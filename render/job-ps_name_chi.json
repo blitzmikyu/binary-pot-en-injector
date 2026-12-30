@@ -1,0 +1,21 @@
+{
+ "name_plaque": {
+  "width": 186,
+  "clear_width": 390
+ },
+ "regions": [
+  {
+   "box": [
+    0,
+    0,
+    185,
+    64
+   ],
+   "text": "Chitose",
+   "size": 32,
+   "stroke_w": 3,
+   "dy": -1,
+   "inpaint": false
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "mode": "sm_comment_card",
+ "source": "gfx-orig/arc1/sm_com19.jpg",
+ "output": "gfx-work/arc1/sm_com19.jpg",
+ "background": "5th-percentile clean median stack of sm_com01-20 (identical purple texture)",
+ "title": {
+  "text": "19. Colors of Infinity",
+  "box": [
+   5,
+   2,
+   440,
+   26
+  ],
+  "size": 16,
+  "fill": "#f7f5ff",
+  "stroke": "#3f48ad",
+  "stroke_w": 1
+ },
+ "comment": {
+  "text": "This one came together surprisingly smoothly. Vocalist masa once again worked hard despite throat trouble (he did voice work too). Sorry the melody is difficult to sing. Please try it yourselves.",
+  "wrapped": "This one came together surprisingly smoothly. Vocalist masa once\nagain worked hard despite throat trouble (he did voice work too).\nSorry the melody is difficult to sing. Please try it yourselves.",
+  "box": [
+   9,
+   29,
+   438,
+   97
+  ],
+  "size": 11,
+  "fill": "#f0edff",
+  "spacing": 1
+ },
+ "notes": "Composer comment translated; dense prose uses the original compact card layout."
+}

@@ -1,0 +1,18 @@
+{
+ "mode": "four_cell_round_system_strip_rebuild",
+ "source": "gfx-orig/arc1/ps_sys.jpg",
+ "output": "gfx-work/arc1/ps_sys.jpg",
+ "layout": "[normal RGB | normal inverted alpha | hover RGB | hover inverted alpha]",
+ "cell_size": [
+  105,
+  70
+ ],
+ "texts": [
+  "SYSTEM",
+  "SYSTEM"
+ ],
+ "normal_fill": "#ffffff",
+ "hover_fill": "#ffd34a",
+ "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+ "notes": "Entire color/alpha cells rebuilt so no Japanese silhouette remains in the inverted alpha data."
+}

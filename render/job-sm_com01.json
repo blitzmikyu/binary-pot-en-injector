@@ -1,0 +1,33 @@
+{
+ "mode": "sm_comment_card",
+ "source": "gfx-orig/arc1/sm_com01.jpg",
+ "output": "gfx-work/arc1/sm_com01.jpg",
+ "background": "5th-percentile clean median stack of sm_com01-20 (identical purple texture)",
+ "title": {
+  "text": "1. First Avenue",
+  "box": [
+   5,
+   2,
+   440,
+   26
+  ],
+  "size": 16,
+  "fill": "#f7f5ff",
+  "stroke": "#3f48ad",
+  "stroke_w": 1
+ },
+ "comment": {
+  "text": "This song could never have come together without vocalist masa's overwhelming singing power. It's incredibly fast and incredibly high. How did it end up like this? It's warped, but I love it. Sorry for enjoying myself so much!",
+  "wrapped": "This song could never have come together without vocalist masa's\noverwhelming singing power. It's incredibly fast and incredibly high.\nHow did it end up like this? It's warped, but I love it. Sorry for\nenjoying myself so much!",
+  "box": [
+   9,
+   29,
+   438,
+   97
+  ],
+  "size": 11,
+  "fill": "#f0edff",
+  "spacing": 1
+ },
+ "notes": "Composer comment translated; dense prose uses the original compact card layout."
+}

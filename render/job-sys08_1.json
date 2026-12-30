@@ -1,0 +1,23 @@
+{
+ "alpha_strip": true,
+ "regions": [
+  {
+   "cell": 0,
+   "text": "Read Only",
+   "size": 22,
+   "stroke_w": 1,
+   "fill": "#f8f8f8",
+   "stroke": "#f8f8f8",
+   "shadow_fill": "#303030"
+  },
+  {
+   "cell": 1,
+   "text": "Read Only",
+   "size": 22,
+   "stroke_w": 1,
+   "fill": "#d85818",
+   "stroke": "#d85818",
+   "shadow_fill": "#301808"
+  }
+ ]
+}

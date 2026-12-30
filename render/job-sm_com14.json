@@ -1,0 +1,33 @@
+{
+ "mode": "sm_comment_card",
+ "source": "gfx-orig/arc1/sm_com14.jpg",
+ "output": "gfx-work/arc1/sm_com14.jpg",
+ "background": "5th-percentile clean median stack of sm_com01-20 (identical purple texture)",
+ "title": {
+  "text": "14. I Like Coppola",
+  "box": [
+   5,
+   2,
+   440,
+   26
+  ],
+  "size": 16,
+  "fill": "#f7f5ff",
+  "stroke": "#3f48ad",
+  "stroke_w": 1
+ },
+ "comment": {
+  "text": "BGM written for Miki and Carmine's battle(?) scene. This game's tracks, this one included, tend to have intros that stand out more than necessary, which caused me no end of grief. I owe the director more than I can say.",
+  "wrapped": "BGM written for Miki and Carmine's battle(?) scene. This game's\ntracks, this one included, tend to have intros that stand out more\nthan necessary, which caused me no end of grief. I owe the director\nmore than I can say.",
+  "box": [
+   9,
+   29,
+   438,
+   97
+  ],
+  "size": 11,
+  "fill": "#f0edff",
+  "spacing": 1
+ },
+ "notes": "Composer comment translated; dense prose uses the original compact card layout."
+}

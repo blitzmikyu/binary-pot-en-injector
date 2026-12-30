@@ -1,0 +1,10 @@
+{
+ "mode": "resize_localized_logo_tile",
+ "source": "gfx-work/arc9/mem_huta.jpg",
+ "output": "gfx-work/arc1/cg_huta.jpg",
+ "resize": [
+  105,
+  80
+ ],
+ "notes": "Downscaled copy of the localized mem_huta placeholder, matching the original asset relationship."
+}

@@ -1,0 +1,12 @@
+{
+ "mode": "cg_gallery_header_nav",
+ "source": "gfx-orig/arc1/cg_nat03.jpg",
+ "output": "gfx-work/arc1/cg_nat03.jpg",
+ "heroine": "Natsuko Suwa",
+ "controls": [
+  "BACK",
+  "EXIT",
+  "NEXT"
+ ],
+ "notes": "Japanese heroine logotype replaced by two-line natural-English-order name; bilingual circular nav labels unified into single English controls."
+}

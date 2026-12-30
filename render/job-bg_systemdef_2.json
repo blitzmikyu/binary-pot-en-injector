@@ -1,0 +1,337 @@
+{
+ "mode": "dual_alpha",
+ "source": "gfx-orig/arc1/bg_systemdef_2.jpg",
+ "output": "gfx-work/arc1/bg_systemdef_2.jpg",
+ "notes": "System-menu labels; color half rebuilt and matching inverted-alpha silhouettes redrawn.",
+ "regions": [
+  {
+   "box": [
+    330,
+    77,
+    470,
+    120
+   ],
+   "text": "SYSTEM",
+   "size": 28,
+   "align": "center",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 1,
+   "text_box": [
+    320,
+    76,
+    480,
+    121
+   ]
+  },
+  {
+   "box": [
+    118,
+    135,
+    184,
+    162
+   ],
+   "text": "Data",
+   "size": 21,
+   "align": "left",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    120,
+    135,
+    300,
+    162
+   ],
+   "margin": 2
+  },
+  {
+   "box": [
+    118,
+    176,
+    226,
+    202
+   ],
+   "text": "Screen Mode",
+   "size": 20,
+   "align": "left",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    120,
+    176,
+    360,
+    202
+   ],
+   "margin": 2
+  },
+  {
+   "box": [
+    118,
+    216,
+    357,
+    242
+   ],
+   "text": "Voice Cut on Click",
+   "size": 20,
+   "align": "left",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    120,
+    216,
+    430,
+    242
+   ],
+   "margin": 2
+  },
+  {
+   "box": [
+    118,
+    256,
+    308,
+    282
+   ],
+   "text": "Skip Function",
+   "size": 20,
+   "align": "left",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    120,
+    256,
+    390,
+    282
+   ],
+   "margin": 2
+  },
+  {
+   "box": [
+    118,
+    296,
+    282,
+    322
+   ],
+   "text": "BGM Volume",
+   "size": 20,
+   "align": "left",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    120,
+    296,
+    360,
+    322
+   ],
+   "margin": 2
+  },
+  {
+   "box": [
+    398,
+    296,
+    445,
+    322
+   ],
+   "text": "Mute",
+   "size": 19,
+   "align": "center",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    382,
+    296,
+    460,
+    322
+   ]
+  },
+  {
+   "box": [
+    636,
+    296,
+    687,
+    322
+   ],
+   "text": "Max",
+   "size": 19,
+   "align": "center",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    620,
+    296,
+    704,
+    322
+   ]
+  },
+  {
+   "box": [
+    118,
+    336,
+    282,
+    362
+   ],
+   "text": "Voice Volume",
+   "size": 20,
+   "align": "left",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    120,
+    336,
+    370,
+    362
+   ],
+   "margin": 2
+  },
+  {
+   "box": [
+    398,
+    336,
+    445,
+    362
+   ],
+   "text": "Mute",
+   "size": 19,
+   "align": "center",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    382,
+    336,
+    460,
+    362
+   ]
+  },
+  {
+   "box": [
+    636,
+    336,
+    687,
+    362
+   ],
+   "text": "Max",
+   "size": 19,
+   "align": "center",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    620,
+    336,
+    704,
+    362
+   ]
+  },
+  {
+   "box": [
+    118,
+    376,
+    326,
+    402
+   ],
+   "text": "Text Speed",
+   "size": 20,
+   "align": "left",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    120,
+    376,
+    360,
+    402
+   ],
+   "margin": 2
+  },
+  {
+   "box": [
+    398,
+    376,
+    445,
+    402
+   ],
+   "text": "Slow",
+   "size": 19,
+   "align": "center",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    382,
+    376,
+    460,
+    402
+   ]
+  },
+  {
+   "box": [
+    636,
+    376,
+    687,
+    402
+   ],
+   "text": "Fastest",
+   "size": 19,
+   "align": "center",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 0,
+   "text_box": [
+    610,
+    376,
+    714,
+    402
+   ]
+  }
+ ]
+}

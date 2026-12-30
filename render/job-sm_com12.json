@@ -1,0 +1,33 @@
+{
+ "mode": "sm_comment_card",
+ "source": "gfx-orig/arc1/sm_com12.jpg",
+ "output": "gfx-work/arc1/sm_com12.jpg",
+ "background": "5th-percentile clean median stack of sm_com01-20 (identical purple texture)",
+ "title": {
+  "text": "12. We're the Plumber Brothers☆",
+  "box": [
+   5,
+   2,
+   440,
+   26
+  ],
+  "size": 16,
+  "fill": "#f7f5ff",
+  "stroke": "#3f48ad",
+  "stroke_w": 1
+ },
+ "comment": {
+  "text": "So that was the occupation of those brothers who eat mushrooms and grow huge. I only learned there was such a job title when the movie adaptation came out. I've been explaining nothing but titles for a while now, haven't I?",
+  "wrapped": "So that was the occupation of those brothers who eat mushrooms\nand grow huge. I only learned there was such a job title when the\nmovie adaptation came out. I've been explaining nothing but titles\nfor a while now, haven't I?",
+  "box": [
+   9,
+   29,
+   438,
+   97
+  ],
+  "size": 11,
+  "fill": "#f0edff",
+  "spacing": 1
+ },
+ "notes": "Composer comment translated; dense prose uses the original compact card layout."
+}

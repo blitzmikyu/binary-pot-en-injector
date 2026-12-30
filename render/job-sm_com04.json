@@ -1,0 +1,33 @@
+{
+ "mode": "sm_comment_card",
+ "source": "gfx-orig/arc1/sm_com04.jpg",
+ "output": "gfx-work/arc1/sm_com04.jpg",
+ "background": "5th-percentile clean median stack of sm_com01-20 (identical purple texture)",
+ "title": {
+  "text": "4. Spring (Couples Only)",
+  "box": [
+   5,
+   2,
+   440,
+   26
+  ],
+  "size": 16,
+  "fill": "#f7f5ff",
+  "stroke": "#3f48ad",
+  "stroke_w": 1
+ },
+ "comment": {
+  "text": "A warning motif asking whether even nature itself must bow before the supremacy of love... Sorry, never mind, I'll be quiet now (lol).",
+  "wrapped": "A warning motif asking whether even nature itself must bow before\nthe supremacy of love... Sorry, never mind, I'll be quiet now (lol).",
+  "box": [
+   9,
+   29,
+   438,
+   97
+  ],
+  "size": 11,
+  "fill": "#f0edff",
+  "spacing": 1
+ },
+ "notes": "Composer comment translated; dense prose uses the original compact card layout."
+}

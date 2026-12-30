@@ -1,0 +1,19 @@
+{
+ "mode": "omake_episode_index_only",
+ "source": "gfx-orig/arc1/title_omake2.jpg",
+ "output": "gfx-work/arc1/title_omake2.jpg",
+ "episodes": [
+  "Mission: Innerspace",
+  "Raising a Daughter, Get You!",
+  "Near-Future Overlord Chronicles",
+  "Platonic but Lovey-Dovey in Uniform",
+  "The Last Emperor"
+ ],
+ "band": [
+  136,
+  426,
+  730,
+  594
+ ],
+ "notes": "v1.2.0 rework: original artwork and logotype preserved; only the five-row Japanese episode index is replaced, with English rows in the cyan-outline style. Supersedes the pass-2 full-plaque treatment in excluded-title-logo/."
+}

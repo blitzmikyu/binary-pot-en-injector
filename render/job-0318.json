@@ -1,0 +1,15 @@
+{
+ "mode": "date_card",
+ "source": "gfx-orig/arc1/0318.jpg",
+ "output": "gfx-work/arc1/0318.jpg",
+ "text": "Tuesday, March 18",
+ "box": [
+  95,
+  245,
+  705,
+  335
+ ],
+ "size": 46,
+ "logo": "rebuilt as English Binary Pot",
+ "notes": "Shared light background recovered with a 92nd-percentile stack, then former text/logo areas are covered with feathered pale washes; logotype replaced in English."
+}

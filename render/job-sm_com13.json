@@ -1,0 +1,33 @@
+{
+ "mode": "sm_comment_card",
+ "source": "gfx-orig/arc1/sm_com13.jpg",
+ "output": "gfx-work/arc1/sm_com13.jpg",
+ "background": "5th-percentile clean median stack of sm_com01-20 (identical purple texture)",
+ "title": {
+  "text": "13. Waitress Furinkazan",
+  "box": [
+   5,
+   2,
+   440,
+   26
+  ],
+  "size": 16,
+  "fill": "#f7f5ff",
+  "stroke": "#3f48ad",
+  "stroke_w": 1
+ },
+ "comment": {
+  "text": "Right, let me actually explain the song. This is a half-hearted arrangement of the OP \"First Avenue\" (end of explanation). Speaking of Furinkazan, there are the Takeda Four Heavenly Kings. I adore Masakage Yamagata and Masanobu Kosaka. Ahh.",
+  "wrapped": "Right, let me actually explain the song. This is a half-hearted\narrangement of the OP \"First Avenue\" (end of explanation).\nSpeaking of Furinkazan, there are the Takeda Four Heavenly Kings. I\nadore Masakage Yamagata and Masanobu Kosaka. Ahh.",
+  "box": [
+   9,
+   29,
+   438,
+   97
+  ],
+  "size": 11,
+  "fill": "#f0edff",
+  "spacing": 1
+ },
+ "notes": "Composer comment translated; dense prose uses the original compact card layout."
+}

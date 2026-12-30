@@ -1,0 +1,33 @@
+{
+ "mode": "sm_comment_card",
+ "source": "gfx-orig/arc1/sm_com20.jpg",
+ "output": "gfx-work/arc1/sm_com20.jpg",
+ "background": "5th-percentile clean median stack of sm_com01-20 (identical purple texture)",
+ "title": {
+  "text": "20. Verdure",
+  "box": [
+   5,
+   2,
+   440,
+   26
+  ],
+  "size": 16,
+  "fill": "#f7f5ff",
+  "stroke": "#3f48ad",
+  "stroke_w": 1
+ },
+ "comment": {
+  "text": "The hardest delivery in this game. Since \"Colors of Infinity\" became serious, I agonized even more. Thank you for staying with me through all these silly comments. Happiness to you all.",
+  "wrapped": "The hardest delivery in this game. Since \"Colors of Infinity\" became\nserious, I agonized even more. Thank you for staying with me\nthrough all these silly comments. Happiness to you all.",
+  "box": [
+   9,
+   29,
+   438,
+   97
+  ],
+  "size": 11,
+  "fill": "#f0edff",
+  "spacing": 1
+ },
+ "notes": "Composer comment translated; dense prose uses the original compact card layout."
+}

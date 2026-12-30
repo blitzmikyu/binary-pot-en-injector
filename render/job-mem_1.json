@@ -1,0 +1,69 @@
+{
+ "mode": "memories_menu_rebuild",
+ "source": "gfx-orig/arc1/mem_1.jpg",
+ "output": "gfx-work/arc1/mem_1.jpg",
+ "header": {
+  "text": "Memory Mode",
+  "position": [
+   35,
+   105
+  ],
+  "size": 36,
+  "small_header": "- MEMORIES -",
+  "quote": "Set forth and walk about in the \"WORLD\",\nthrough its length and breadth;\nfor to you I will give it.",
+  "quote_position": [
+   12,
+   130
+  ],
+  "quote_size": 11,
+  "donor": "gfx-orig/arc/bg_012.jpg white-lifted by 50%"
+ },
+ "slot_tile": "gfx-work/arc9/mem_huta.jpg",
+ "slot_positions": [
+  [
+   310,
+   100
+  ],
+  [
+   470,
+   100
+  ],
+  [
+   630,
+   100
+  ],
+  [
+   215,
+   225
+  ],
+  [
+   375,
+   225
+  ],
+  [
+   535,
+   225
+  ],
+  [
+   120,
+   350
+  ],
+  [
+   280,
+   350
+  ],
+  [
+   440,
+   350
+  ]
+ ],
+ "exit_button": {
+  "center": [
+   744,
+   550
+  ],
+  "text": "EXIT",
+  "radius": 32
+ },
+ "notes": "Japanese mode title and placeholder logos replaced; English flavor quote retained/retypeset."
+}

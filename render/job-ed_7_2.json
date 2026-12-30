@@ -1,0 +1,17 @@
+{
+ "mode": "civic_signage",
+ "source": "gfx-orig/arc9/ed_7_2.jpg",
+ "output": "gfx-work/arc9/ed_7_2.jpg",
+ "regions": [
+  {
+   "text": "TAX MONTH",
+   "box": [
+    0,
+    198,
+    158,
+    237
+   ]
+  }
+ ],
+ "notes": "Source banner is cropped at the left edge; concise translation fitted to visible sign. English credit overlay is original."
+}

@@ -1,0 +1,27 @@
+{
+ "mode": "civic_signage",
+ "source": "gfx-orig/arc/bg_101.jpg",
+ "output": "gfx-work/arc/bg_101.jpg",
+ "regions": [
+  {
+   "text": "TAX ENFORCEMENT MONTH",
+   "box": [
+    48,
+    223,
+    203,
+    259
+   ]
+  },
+  {
+   "text": "LUMIE",
+   "box": [
+    765,
+    62,
+    799,
+    176
+   ],
+   "vertical": true
+  }
+ ],
+ "notes": "Other small storefront lettering was illegible/pseudo-text and intentionally left. Foliage occlusion preserved."
+}

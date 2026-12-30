@@ -1,0 +1,23 @@
+{
+ "alpha_strip": true,
+ "regions": [
+  {
+   "cell": 0,
+   "text": "Back to Title",
+   "size": 20,
+   "stroke_w": 2,
+   "fill": "#ffffff",
+   "stroke": "#1a9bc8",
+   "shadow_fill": "#1a2a4a"
+  },
+  {
+   "cell": 1,
+   "text": "Back to Title",
+   "size": 20,
+   "stroke_w": 2,
+   "fill": "#08a8e8",
+   "stroke": "#005a98",
+   "shadow_fill": "#1a2a4a"
+  }
+ ]
+}

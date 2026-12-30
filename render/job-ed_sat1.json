@@ -1,0 +1,26 @@
+{
+ "mode": "product_label_overlay",
+ "source": "gfx-orig/arc9/ed_sat1.jpg",
+ "output": "gfx-work/arc9/ed_sat1.jpg",
+ "regions": [
+  {
+   "text": "Cauliflower",
+   "box": [
+    551,
+    471,
+    633,
+    509
+   ]
+  },
+  {
+   "text": "Blueberry\nJam",
+   "box": [
+    394,
+    532,
+    468,
+    569
+   ]
+  }
+ ],
+ "notes": "Same product-label treatment as eve_sat03; package microcopy is illegible in source."
+}

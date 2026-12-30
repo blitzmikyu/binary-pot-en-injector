@@ -1,0 +1,32 @@
+{
+ "mode": "periodic_watermark_logo_tile",
+ "source": "gfx-orig/arc9/mem_huta.jpg",
+ "output": "gfx-work/arc9/mem_huta.jpg",
+ "clean_box": [
+  25,
+  27,
+  128,
+  91
+ ],
+ "period_vectors": [
+  [
+   -22,
+   -22
+  ],
+  [
+   22,
+   22
+  ],
+  [
+   -44,
+   -44
+  ],
+  [
+   44,
+   44
+  ]
+ ],
+ "text": "BINARY\nPOT",
+ "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+ "notes": "Japanese logotype removed using the repeating Binary Pot watermark period; English display logo redrawn."
+}

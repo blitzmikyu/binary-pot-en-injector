@@ -1,0 +1,33 @@
+{
+ "mode": "sm_comment_card",
+ "source": "gfx-orig/arc1/sm_com08.jpg",
+ "output": "gfx-work/arc1/sm_com08.jpg",
+ "background": "5th-percentile clean median stack of sm_com01-20 (identical purple texture)",
+ "title": {
+  "text": "8. Dance with the Rodents♪",
+  "box": [
+   5,
+   2,
+   440,
+   26
+  ],
+  "size": 16,
+  "fill": "#f7f5ff",
+  "stroke": "#3f48ad",
+  "stroke_w": 1
+ },
+ "comment": {
+  "text": "The theme of the World. I struggled hard to give it an amusement-park atmosphere. During production, I even had nightmares about the Mouse.",
+  "wrapped": "The theme of the World. I struggled hard to give it an\namusement-park atmosphere. During production, I even had\nnightmares about the Mouse.",
+  "box": [
+   9,
+   29,
+   438,
+   97
+  ],
+  "size": 11,
+  "fill": "#f0edff",
+  "spacing": 1
+ },
+ "notes": "Composer comment translated; dense prose uses the original compact card layout."
+}

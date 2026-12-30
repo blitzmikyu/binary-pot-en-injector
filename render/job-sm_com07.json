@@ -1,0 +1,33 @@
+{
+ "mode": "sm_comment_card",
+ "source": "gfx-orig/arc1/sm_com07.jpg",
+ "output": "gfx-work/arc1/sm_com07.jpg",
+ "background": "5th-percentile clean median stack of sm_com01-20 (identical purple texture)",
+ "title": {
+  "text": "7. Me Lounging, You Watching",
+  "box": [
+   5,
+   2,
+   440,
+   26
+  ],
+  "size": 16,
+  "fill": "#f7f5ff",
+  "stroke": "#3f48ad",
+  "stroke_w": 1
+ },
+ "comment": {
+  "text": "The BGM that plays in the protagonist's room. The easiest delivery in this game. Perhaps because it was finished early, this track alone felt out of place—yet it fit perfectly. Don't you think lazing around your own room is the ultimate luxury?",
+  "wrapped": "The BGM that plays in the protagonist's room. The easiest delivery\nin this game. Perhaps because it was finished early, this track alone\nfelt out of place—yet it fit perfectly. Don't you think lazing around\nyour own room is the ultimate luxury?",
+  "box": [
+   9,
+   29,
+   438,
+   97
+  ],
+  "size": 11,
+  "fill": "#f0edff",
+  "spacing": 1
+ },
+ "notes": "Composer comment translated; dense prose uses the original compact card layout."
+}

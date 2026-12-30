@@ -1,0 +1,31 @@
+{
+ "mode": "dual_alpha",
+ "source": "gfx-orig/arc1/bg_systemsave08.jpg",
+ "output": "gfx-work/arc1/bg_systemsave08.jpg",
+ "notes": "SAVE-menu heading; page numbers and ruled rows are original English/numeric art.",
+ "regions": [
+  {
+   "box": [
+    340,
+    80,
+    464,
+    121
+   ],
+   "text": "SAVE",
+   "size": 25,
+   "align": "center",
+   "stroke_w": 2,
+   "shadow_offset": [
+    2,
+    2
+   ],
+   "clear_pad": 1,
+   "text_box": [
+    330,
+    80,
+    470,
+    121
+   ]
+  }
+ ]
+}

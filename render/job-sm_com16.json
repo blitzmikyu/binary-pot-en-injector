@@ -1,0 +1,33 @@
+{
+ "mode": "sm_comment_card",
+ "source": "gfx-orig/arc1/sm_com16.jpg",
+ "output": "gfx-work/arc1/sm_com16.jpg",
+ "background": "5th-percentile clean median stack of sm_com01-20 (identical purple texture)",
+ "title": {
+  "text": "16. Don't Cry, Okay?",
+  "box": [
+   5,
+   2,
+   440,
+   26
+  ],
+  "size": 16,
+  "fill": "#f7f5ff",
+  "stroke": "#3f48ad",
+  "stroke_w": 1
+ },
+ "comment": {
+  "text": "For quiet, sentimental scenes. It's simply a music box. Incidentally, I don't own a single music box. I want one. Music boxes are nice, aren't they?",
+  "wrapped": "For quiet, sentimental scenes. It's simply a music box. Incidentally, I\ndon't own a single music box. I want one. Music boxes are nice,\naren't they?",
+  "box": [
+   9,
+   29,
+   438,
+   97
+  ],
+  "size": 11,
+  "fill": "#f0edff",
+  "spacing": 1
+ },
+ "notes": "Composer comment translated; dense prose uses the original compact card layout."
+}

@@ -1,0 +1,13 @@
+{
+ "mode": "date_holiday_caption",
+ "source": "gfx-orig/arc1/date_0321.jpg",
+ "output": "gfx-work/arc1/date_0321.jpg",
+ "text": "Equinox Day",
+ "box": [
+  116,
+  68,
+  176,
+  96
+ ],
+ "notes": "NScripter alpha strip in right half preserved byte-for-byte except JPEG recompression; caption shortened to fit the wheel."
+}

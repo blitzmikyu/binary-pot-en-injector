@@ -1,0 +1,21 @@
+{
+ "name_plaque": {
+  "width": 184,
+  "clear_width": 390
+ },
+ "regions": [
+  {
+   "box": [
+    0,
+    0,
+    183,
+    64
+   ],
+   "text": "Kasumi",
+   "size": 32,
+   "stroke_w": 3,
+   "dy": -1,
+   "inpaint": false
+  }
+ ]
+}

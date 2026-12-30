@@ -1,0 +1,21 @@
+{
+ "mode": "rm_series_web_panel",
+ "source": "gfx-orig/arc/eve_mil10_2.jpg",
+ "output": "gfx-work/arc/eve_mil10_2.jpg",
+ "panel_interior": [
+  233,
+  377,
+  398,
+  477
+ ],
+ "title": {
+  "text": "New Care Robot RM Series",
+  "size": 9
+ },
+ "body": {
+  "text": "The RM Series debuted this year, enhancing the 1999 RM-P prototype with fire detection and mobility assistance. Cleaning and laundry functions remain, and new nutrition management enables wider care. The first run is sold out! Click below for the purchase page and reserve yours soon!",
+  "wrapped": "The RM Series debuted this year,\nenhancing the 1999 RM-P prototype\nwith fire detection and mobility\nassistance. Cleaning and laundry\nfunctions remain, and new nutrition\nmanagement enables wider care. The\nfirst run is sold out! Click below for\nthe purchase page and reserve yours\nsoon!",
+  "size": 7
+ },
+ "notes": "Japanese product-page copy inpainted and replaced. Upper green browser microtext remains illegible pseudo-text as noted in inventory."
+}

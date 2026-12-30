@@ -1,0 +1,28 @@
+{
+ "mode": "product_label_overlay",
+ "source": "gfx-orig/arc/eve_sat03_1.jpg",
+ "output": "gfx-work/arc/eve_sat03_1.jpg",
+ "regions": [
+  {
+   "box": [
+    551,
+    471,
+    633,
+    509
+   ],
+   "text": "Cauliflower",
+   "size": 8
+  },
+  {
+   "box": [
+    394,
+    532,
+    468,
+    569
+   ],
+   "text": "Blueberry\nJam",
+   "size": 8
+  }
+ ],
+ "notes": "Small origin/ingredient microcopy is blurred in the source and intentionally not invented."
+}

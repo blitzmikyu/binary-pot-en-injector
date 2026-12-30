@@ -1,0 +1,25 @@
+{
+ "alpha_strip": true,
+ "regions": [
+  {
+   "cell": 0,
+   "text": "No",
+   "size": 16,
+   "stroke_w": 2,
+   "fill": "#ffffff",
+   "stroke": "#4058d8",
+   "shadow_fill": "#202848",
+   "fit_extra_y": -4
+  },
+  {
+   "cell": 1,
+   "text": "No",
+   "size": 16,
+   "stroke_w": 2,
+   "fill": "#f8e800",
+   "stroke": "#4058d8",
+   "shadow_fill": "#202848",
+   "fit_extra_y": -4
+  }
+ ]
+}

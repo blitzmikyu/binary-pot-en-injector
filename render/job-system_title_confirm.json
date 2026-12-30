@@ -1,0 +1,21 @@
+{
+ "regions": [
+  {
+   "box": [
+    286,
+    235,
+    514,
+    316
+   ],
+   "text": "Return to\nthe title?\nAre you sure?",
+   "size": 18,
+   "stroke_w": 2,
+   "spacing": 2,
+   "fill": "#ffffff",
+   "stroke": "#4058d8",
+   "shadow_fill": "#101828",
+   "pad": 3,
+   "solid_fill": "#02368c"
+  }
+ ]
+}

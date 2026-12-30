@@ -1,0 +1,296 @@
+{
+ "mode": "sound_mode_track_list",
+ "source": "gfx-orig/arc1/sm_bg4.jpg",
+ "output": "gfx-work/arc1/sm_bg4.jpg",
+ "background_reconstruction": {
+  "donor": "gfx-orig/arc/bg_201.jpg",
+  "region": [
+   0,
+   82,
+   799,
+   417
+  ],
+  "per_channel_linear_transform": [
+   [
+    0.51004862,
+    126.14413351
+   ],
+   [
+    0.49784037,
+    127.82554419
+   ],
+   [
+    0.48626912,
+    129.48490869
+   ]
+  ],
+  "reason": "sound-mode café art is the clean bg_201 background with a white lift"
+ },
+ "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+ "rows": [
+  {
+   "track": 1,
+   "text": "1. First Avenue",
+   "box": [
+    90,
+    94,
+    382,
+    124
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 2,
+   "text": "2. Smile Reverse Thrust",
+   "box": [
+    90,
+    125,
+    382,
+    155
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 3,
+   "text": "3. I'm Feeling at Peace",
+   "box": [
+    90,
+    156,
+    382,
+    186
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 4,
+   "text": "4. Spring (Couples Only)",
+   "box": [
+    90,
+    187,
+    382,
+    217
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 5,
+   "text": "5. Are You Ready!",
+   "box": [
+    90,
+    218,
+    382,
+    248
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 6,
+   "text": "6. Scatter, Snot",
+   "box": [
+    90,
+    249,
+    382,
+    279
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 7,
+   "text": "7. Me Lounging, You Watching",
+   "box": [
+    90,
+    280,
+    382,
+    310
+   ],
+   "size": 16,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 8,
+   "text": "8. Dance with the Rodents♪",
+   "box": [
+    90,
+    311,
+    382,
+    341
+   ],
+   "size": 18,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 9,
+   "text": "9. Net s[e]rf",
+   "box": [
+    90,
+    342,
+    382,
+    372
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 10,
+   "text": "10. Behind the Light",
+   "box": [
+    90,
+    373,
+    382,
+    403
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 11,
+   "text": "11. Right, Guys? ~Airheads Welcome~",
+   "box": [
+    406,
+    94,
+    776,
+    124
+   ],
+   "size": 16,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 12,
+   "text": "12. We're the Plumber Brothers☆",
+   "box": [
+    406,
+    125,
+    776,
+    155
+   ],
+   "size": 19,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 13,
+   "text": "13. Waitress Furinkazan",
+   "box": [
+    406,
+    156,
+    776,
+    186
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 14,
+   "text": "14. I Like Coppola",
+   "box": [
+    406,
+    187,
+    776,
+    217
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 15,
+   "text": "15. You're the Target.",
+   "box": [
+    406,
+    218,
+    776,
+    248
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 16,
+   "text": "16. Don't Cry, Okay?",
+   "box": [
+    406,
+    249,
+    776,
+    279
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 17,
+   "text": "17. I Turned and There You Were",
+   "box": [
+    406,
+    280,
+    776,
+    310
+   ],
+   "size": 19,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 18,
+   "text": "18. First Avenue (Long Ver.)",
+   "box": [
+    406,
+    311,
+    776,
+    341
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 19,
+   "text": "19. Colors of Infinity",
+   "box": [
+    406,
+    342,
+    776,
+    372
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  },
+  {
+   "track": 20,
+   "text": "20. Verdure",
+   "box": [
+    406,
+    373,
+    776,
+    403
+   ],
+   "size": 20,
+   "fill": "#f6aa18"
+  }
+ ],
+ "controls": [
+  {
+   "center": [
+    559,
+    542
+   ],
+   "text": "EXIT"
+  },
+  {
+   "center": [
+    636,
+    542
+   ],
+   "text": "STOP"
+  },
+  {
+   "center": [
+    713,
+    542
+   ],
+   "text": "PLAY"
+  }
+ ],
+ "notes": "All rows including originally Latin titles redrawn for consistent ASCII numbering and outlines. sm_bg4 uses the original orange selected-row fill."
+}

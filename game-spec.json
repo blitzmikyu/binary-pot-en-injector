@@ -1,0 +1,3403 @@
+{
+ "game": "binary-pot",
+ "game_title": "Binary Pot",
+ "version": "1.2.0",
+ "original_nscript_sha256": "6ab366103101358543e63c5a901ae976e574d57a7db2b31e6505d19a9cb944b3",
+ "translation_rows": "translation.jsonl",
+ "script_chain": {
+  "page_lines": 4,
+  "emdash_to_double_hyphen": true,
+  "drop_empty_target": false,
+  "postprocess": {
+   "script": "postprocess_script.py"
+  },
+  "final_nscript_sha256": "d6e54b7e03e2febae67b585a0fdc3f4bc041cc2c275957c85c02ee354671bcd0"
+ },
+ "image_chain": {
+  "driver": "bp_game",
+  "inputs": [
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_011.jpg",
+    "dest": "gfx-orig/arc/bg_011.jpg",
+    "sha256": "7446bcdf396b23af741cfaad5058b46186f00bca2f33ac195847734343698640"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_012.jpg",
+    "dest": "gfx-orig/arc/bg_012.jpg",
+    "sha256": "35d8bd12ed7aa69e4a40fb7e257dd8135e6b77fd2d06e56ab27c71c79494ec97"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_021.jpg",
+    "dest": "gfx-orig/arc/bg_021.jpg",
+    "sha256": "888a27d3ee063090c6bb2d90bd999e9365d7bb2413ba22966367088485388b50"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_022.jpg",
+    "dest": "gfx-orig/arc/bg_022.jpg",
+    "sha256": "4c54d994245a4d2ae0dcab6057a55712eea422a2aeef8205421896025e3ebd6c"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_031.jpg",
+    "dest": "gfx-orig/arc/bg_031.jpg",
+    "sha256": "6b10ec50f1419e683c71cc7089c22c58ec7412032d3288c6fa0df99b56e2c3c7"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_032.jpg",
+    "dest": "gfx-orig/arc/bg_032.jpg",
+    "sha256": "304a87547e9103b3e630a458b77549852d68bc32e89966bf16b0a3f85c1bdffe"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_033.jpg",
+    "dest": "gfx-orig/arc/bg_033.jpg",
+    "sha256": "cca350901f726826a1bbb5cd0a9b21323123aba4a49c8144f81475c6374f3931"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_041.jpg",
+    "dest": "gfx-orig/arc/bg_041.jpg",
+    "sha256": "55e1bbb65fd6300c8d24102886fd977a3570d95c30b6f8c074c5d922dbc37f26"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_042.jpg",
+    "dest": "gfx-orig/arc/bg_042.jpg",
+    "sha256": "84866e55f4f9bcc961eedd6872d2ad012c954131f0b279d957f517b0bb646b79"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_051.jpg",
+    "dest": "gfx-orig/arc/bg_051.jpg",
+    "sha256": "4f86d7e715cf16e3e569aff37fd1f3aaa471a146d22432520a1aeee54fd7df0b"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_061.jpg",
+    "dest": "gfx-orig/arc/bg_061.jpg",
+    "sha256": "c1225e9b3ad099db0a415e8b0628b17269727ae97fbd41e07c033184699ca41b"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_071.jpg",
+    "dest": "gfx-orig/arc/bg_071.jpg",
+    "sha256": "cfbb6365002b25412505054b771c3f12a17da1a7c43f761bcc3dec9619bbd0ef"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_081.jpg",
+    "dest": "gfx-orig/arc/bg_081.jpg",
+    "sha256": "3d5de6ce24db4a50def8e966a9b3f808d55fe40df094abe9234bbdba0b3e8e6f"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_082.jpg",
+    "dest": "gfx-orig/arc/bg_082.jpg",
+    "sha256": "e0f5ef6f67eb65ee2e5e9619df87640eb05f54fa7982a29a7df37fa3d34cdbdd"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_083.jpg",
+    "dest": "gfx-orig/arc/bg_083.jpg",
+    "sha256": "1029717a315b4490901e92a585c839652a6d125f09dad2d61672041e4620f8e1"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_091.jpg",
+    "dest": "gfx-orig/arc/bg_091.jpg",
+    "sha256": "b4b37e1acc067b75fcfd6dab19d1c49cb488179cc5508da877698a9b6763f0a6"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_101.jpg",
+    "dest": "gfx-orig/arc/bg_101.jpg",
+    "sha256": "21091dfd7acc3d12eacc8dcf017037cdcbea08c3d612433d0f0326781c292ed9"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_111.jpg",
+    "dest": "gfx-orig/arc/bg_111.jpg",
+    "sha256": "2bc72ec614114e53c2cdf233cbf9898b920d98461dec20a1eb7bb8dd88cfab7e"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_121.jpg",
+    "dest": "gfx-orig/arc/bg_121.jpg",
+    "sha256": "bad0b91d6e2b313d2fbfed45581c5c648f8eb0223e71b6292d0a6cdfd861d77e"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_131.jpg",
+    "dest": "gfx-orig/arc/bg_131.jpg",
+    "sha256": "5441286a084bf87026ceecc206fdb67f98b584bc2aee4f6627f20f9ee3d6a3a9"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_132.jpg",
+    "dest": "gfx-orig/arc/bg_132.jpg",
+    "sha256": "3d20c1004e93383939c4200c59377fbeb964fd05074d28cf92d80e1227e754b9"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_141.jpg",
+    "dest": "gfx-orig/arc/bg_141.jpg",
+    "sha256": "f27ab386c65ff0e0c722b8e7cb765e1ad74177d193c463bb20ff4bbf785884f4"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_151.jpg",
+    "dest": "gfx-orig/arc/bg_151.jpg",
+    "sha256": "e12c8f6d78e05d461e68819142368dc19454ee376acdd2db3183fdf5050c45ad"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_161.jpg",
+    "dest": "gfx-orig/arc/bg_161.jpg",
+    "sha256": "69f44ed08b0395dc03f505ac57f1175a8f11ee1a00542320afb43532c70d2d50"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_181.jpg",
+    "dest": "gfx-orig/arc/bg_181.jpg",
+    "sha256": "0ef0c404101f77845e9ca9846f24ea085083dc881384ac46115370a9ece8bdbe"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_191.jpg",
+    "dest": "gfx-orig/arc/bg_191.jpg",
+    "sha256": "863966b02563f8a859e17e8a773aee8bc624742f7e24ba47191ef10275ffbad3"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_192.jpg",
+    "dest": "gfx-orig/arc/bg_192.jpg",
+    "sha256": "8095dc617b9c45cdf2e42ca7c96a85c98d107fb01942b02180807fc924261f68"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_201.jpg",
+    "dest": "gfx-orig/arc/bg_201.jpg",
+    "sha256": "d8a63baf4d51529fff35b288d6006266fa27f6532bfa0954039adbcde1d41981"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_211.jpg",
+    "dest": "gfx-orig/arc/bg_211.jpg",
+    "sha256": "d1669bd24f92c4dc02c86fdeace53a38e31267992beaa45a657397d69b04c103"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_221.jpg",
+    "dest": "gfx-orig/arc/bg_221.jpg",
+    "sha256": "f7119afa6c1412dcfa119bbc794df887a613a8b7c1093b46aa9654f20ba13c1c"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_231.jpg",
+    "dest": "gfx-orig/arc/bg_231.jpg",
+    "sha256": "9fdfd457678fe9b993f840b1ccca032bab18fa9a6bc9fe0bd34e2a4687a13c59"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_241.jpg",
+    "dest": "gfx-orig/arc/bg_241.jpg",
+    "sha256": "6ef36787e01eb3ac9d740a1b47da689d5c2007dcf1251515c109831c73b5cbe1"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_251.jpg",
+    "dest": "gfx-orig/arc/bg_251.jpg",
+    "sha256": "cadb82b9baf97782b1a02e0135804f319e3dcb4a9bdc655ddb001c61c771d848"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_261.jpg",
+    "dest": "gfx-orig/arc/bg_261.jpg",
+    "sha256": "d15639111bb265fe6c4d1a3a5aa267efdfb32b308ff4ac14fe2d22e50e32d498"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_271.jpg",
+    "dest": "gfx-orig/arc/bg_271.jpg",
+    "sha256": "68254afd0b0fef6a3aece5605823b37511722f7c288b6343acc3b203d626bced"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_281.jpg",
+    "dest": "gfx-orig/arc/bg_281.jpg",
+    "sha256": "8a9af290a886ab7e57e64b9b69149ad34f02f369857b9ee8de2138539e7f27e5"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_291.jpg",
+    "dest": "gfx-orig/arc/bg_291.jpg",
+    "sha256": "c4574988611d8ea13cc9224b4ce7972451068b3eae56569d4b4338cabe3e6705"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_301.jpg",
+    "dest": "gfx-orig/arc/bg_301.jpg",
+    "sha256": "1030c20d3b5b077520207e78ae3fa692c80ac8dfad4f2d09523a2a7807228a0b"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_311.jpg",
+    "dest": "gfx-orig/arc/bg_311.jpg",
+    "sha256": "05fe00924c2886bc52f07bf1d76f11ffab9c1813a2d954f2746243659412b01c"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_321.jpg",
+    "dest": "gfx-orig/arc/bg_321.jpg",
+    "sha256": "2f2248c41e59aebf6df371f96668bc485acc7c4db7b898aaf9623677aebc9325"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_331.jpg",
+    "dest": "gfx-orig/arc/bg_331.jpg",
+    "sha256": "9d050c4b423f08266dbda03ab0b9fc939369693356343f2295c022bef17b4cdb"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_332.jpg",
+    "dest": "gfx-orig/arc/bg_332.jpg",
+    "sha256": "228e4e06defad9c702b05e8c325500b3397150eeaa2a9a1e46c3491b5ed7d70a"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_501.jpg",
+    "dest": "gfx-orig/arc/bg_501.jpg",
+    "sha256": "17828b57cd6c494bf56f326110f29f2e03d7804ac2a8ea428ca93320d6db30f7"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_511.jpg",
+    "dest": "gfx-orig/arc/bg_511.jpg",
+    "sha256": "deffe031be763126b6c81da182b164dea778b08eaf15b9bd510964081041004d"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "bg_521.jpg",
+    "dest": "gfx-orig/arc/bg_521.jpg",
+    "sha256": "a6f98819c0b9dc000afc2345c4a3662df0ab84ce03e7d4523b010ed8801af358"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "black.jpg",
+    "dest": "gfx-orig/arc/black.jpg",
+    "sha256": "8a4c82b7945e4a9b17b8f6c79e5e5074d50b66e1ebd8d43e9aaad3c55338ea8c"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "black2.jpg",
+    "dest": "gfx-orig/arc/black2.jpg",
+    "sha256": "8a4c82b7945e4a9b17b8f6c79e5e5074d50b66e1ebd8d43e9aaad3c55338ea8c"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "blue.jpg",
+    "dest": "gfx-orig/arc/blue.jpg",
+    "sha256": "9d9c15ee2e345e29cb0a4a6fa24d6148b24fe3bd0fba1d4576757a4d2dd0c246"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_all01.jpg",
+    "dest": "gfx-orig/arc/eve_all01.jpg",
+    "sha256": "8345c831b8d05bf7c215de1578598ce202831ad639bf75e41f4642458dacd7a7"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_chi01.jpg",
+    "dest": "gfx-orig/arc/eve_chi01.jpg",
+    "sha256": "dc49896ef6766508ad89490117c6ef1ee26b5e1f401707ca3434591de68dd23b"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_chi02.jpg",
+    "dest": "gfx-orig/arc/eve_chi02.jpg",
+    "sha256": "06b05d03b909a080aae8e232d893cf2f7a168876672c7b27e8183ea5b5415424"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_chi03.jpg",
+    "dest": "gfx-orig/arc/eve_chi03.jpg",
+    "sha256": "9ee38e0e43cc487e012eb2c4ebe80bd67adf3b31ee024a58c07f555dfe38e6a0"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_chi08.jpg",
+    "dest": "gfx-orig/arc/eve_chi08.jpg",
+    "sha256": "6e3dd23d8f345067fd864637857d5673caa54b4518b7bff279e4f6ca306caf17"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_chi10.jpg",
+    "dest": "gfx-orig/arc/eve_chi10.jpg",
+    "sha256": "a9b27eb7099c02b2009d2843a1e2d867dc4f2556db57172349b8b9269d15df40"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_chi10_2.jpg",
+    "dest": "gfx-orig/arc/eve_chi10_2.jpg",
+    "sha256": "f87c0f04a42159158e11d4241f5ea6f21f7cafc451c18f56bb444307ae9e332f"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_kas01.jpg",
+    "dest": "gfx-orig/arc/eve_kas01.jpg",
+    "sha256": "cf5d248e2b2e4c561fadfdc474ae3203d3a6b0c9c5f2ff7c26062454a67e9ef5"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_kas02.jpg",
+    "dest": "gfx-orig/arc/eve_kas02.jpg",
+    "sha256": "4fedea6703b722ab6af2e271c7a63ae62fb698c9c2ec6320cf033ccd0c08800b"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_kas03_1.jpg",
+    "dest": "gfx-orig/arc/eve_kas03_1.jpg",
+    "sha256": "872f89ce5bf7c91b6c7ab12adb0f45424248b218cc1a4be00cf80b5c7af86c68"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_kas03_2.jpg",
+    "dest": "gfx-orig/arc/eve_kas03_2.jpg",
+    "sha256": "379cdda55e0135efcdaece35d65f0a51dd9f03f2d6a8b85c3a14cc3b279bfd24"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_kas08.jpg",
+    "dest": "gfx-orig/arc/eve_kas08.jpg",
+    "sha256": "887d6c361e0f7cb58d3a21271bd160cdbafa52b241a8803e94a189d8dfb6d617"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_kas10.jpg",
+    "dest": "gfx-orig/arc/eve_kas10.jpg",
+    "sha256": "959363661ac851683895643f361d67cb9f7ca0aef2b7576a115e1aa85b69c17e"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_kas10_2.jpg",
+    "dest": "gfx-orig/arc/eve_kas10_2.jpg",
+    "sha256": "844b003071fec856fa02f7e266516f0ab038b869835d786136133861c507277e"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_mil01.jpg",
+    "dest": "gfx-orig/arc/eve_mil01.jpg",
+    "sha256": "bac44a0b8c81f6195c86c3ecfd0c3b5b57c8b8ef62baca993251b9f9df7e6ddd"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_mil08_1.jpg",
+    "dest": "gfx-orig/arc/eve_mil08_1.jpg",
+    "sha256": "3800162119acca3736a44ec9d2fb3cb93fa4744feb27fdc919258b37b18dccd9"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_mil08_2.jpg",
+    "dest": "gfx-orig/arc/eve_mil08_2.jpg",
+    "sha256": "d7e292f49a6e0129d77774954d424a434d506bb457edbf8d2d679a95ffd1397c"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_mil10.jpg",
+    "dest": "gfx-orig/arc/eve_mil10.jpg",
+    "sha256": "61b9198cc049a6628ea3b75f3341f5609496a324ea3a1d18ebb695953c12ad10"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_mil10_2.jpg",
+    "dest": "gfx-orig/arc/eve_mil10_2.jpg",
+    "sha256": "ea36d03ee451fd80c6cd61cc21bcec11bd3b26ce102065ce7c3e816674966711"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_nat01.jpg",
+    "dest": "gfx-orig/arc/eve_nat01.jpg",
+    "sha256": "a376b670741d71187cf6d091d5ea1324095445ba9a3c5060b0c0ff42b3531c84"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_nat02.jpg",
+    "dest": "gfx-orig/arc/eve_nat02.jpg",
+    "sha256": "8e59e01b13ec43cf1ffa20c1f6195ba15fc165da43622168bea7bb03bad4832d"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_nat03.jpg",
+    "dest": "gfx-orig/arc/eve_nat03.jpg",
+    "sha256": "5ebc06b0f0924eed5b680b0f7011baa1c88e75d98e058dfecb8a3f1c7af692cf"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_nat08.jpg",
+    "dest": "gfx-orig/arc/eve_nat08.jpg",
+    "sha256": "46339c387d6ab449671b60408dfb86df36de79d8612ca10110bf9557c1956b81"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_nat10.jpg",
+    "dest": "gfx-orig/arc/eve_nat10.jpg",
+    "sha256": "59aa14a2f8b063905a37a3f82db7e3f50823a7860911a42bd51ef8df1b43f512"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_nat10_2.jpg",
+    "dest": "gfx-orig/arc/eve_nat10_2.jpg",
+    "sha256": "c9b78cddd9e51f554e06dab80b8fc287d87f55704a01de8bcef0043bedd8abef"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_sat01.jpg",
+    "dest": "gfx-orig/arc/eve_sat01.jpg",
+    "sha256": "5c9d6e20cbb65ed91d2217520286079715f8761cbdd126f6ba2b6cf6e29cf615"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_sat02.jpg",
+    "dest": "gfx-orig/arc/eve_sat02.jpg",
+    "sha256": "1928c1523223cebb49ce5866604da2f14c4d4da4788bb12b9c7abc67d21a2fd8"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_sat03_1.jpg",
+    "dest": "gfx-orig/arc/eve_sat03_1.jpg",
+    "sha256": "facd23fdb5e05d07ad0dccf9ef14eba387196fba20aa129e8c6bf55c394edb54"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_sat03_2.jpg",
+    "dest": "gfx-orig/arc/eve_sat03_2.jpg",
+    "sha256": "a299b87f140306ca9dc2f1c9b7fbc3ba7ac21081bac306fc5274b706edfac6bf"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_sat04.jpg",
+    "dest": "gfx-orig/arc/eve_sat04.jpg",
+    "sha256": "ec1b1a3674e311c0bdfa1e48d3a4798aa8f42b0f5df942a2f1cd53b5feaab657"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_sat08.jpg",
+    "dest": "gfx-orig/arc/eve_sat08.jpg",
+    "sha256": "f8745be59e8ddeb3c1d6521610545477897a0ec9428fbdd4555001dd9d5455e3"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_sat10.jpg",
+    "dest": "gfx-orig/arc/eve_sat10.jpg",
+    "sha256": "ef1b13dd9602439b06eb0917e97b937d686ec04a1fd94875ffc7dfdf40783bbe"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_sat10_2.jpg",
+    "dest": "gfx-orig/arc/eve_sat10_2.jpg",
+    "sha256": "ba560a3277918cd3ed87e03ecccca592b85a7d7945cd5a06dfccb716dd50ea3d"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk01.jpg",
+    "dest": "gfx-orig/arc/eve_yuk01.jpg",
+    "sha256": "4c8062d51cd1297a6997c0fdbf5158daa2475697694b95e07720ed9c988b56ee"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk02.jpg",
+    "dest": "gfx-orig/arc/eve_yuk02.jpg",
+    "sha256": "427357f10269f6b3e506fed87614ced9a1f77f5ab287a01f5fe214d898edf7a6"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk03.jpg",
+    "dest": "gfx-orig/arc/eve_yuk03.jpg",
+    "sha256": "2775a3305d1c97c9819d84de7cd841294942325ece4ea64302b304f8237efd92"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk04_1.jpg",
+    "dest": "gfx-orig/arc/eve_yuk04_1.jpg",
+    "sha256": "1f55c3e7ea703ff7302b68e8d04ed219e61fb9f40b8274e9324dfa6c979c3293"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk04_2.jpg",
+    "dest": "gfx-orig/arc/eve_yuk04_2.jpg",
+    "sha256": "77912105a5a37ad948963792bce9b379893a02036ff465db0edc53d9bcb77e9f"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk05.jpg",
+    "dest": "gfx-orig/arc/eve_yuk05.jpg",
+    "sha256": "b312ab011168d1bd7986e4431cf8b4154dd4fe8da06e36e308d304e6f112bae3"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk08.jpg",
+    "dest": "gfx-orig/arc/eve_yuk08.jpg",
+    "sha256": "349d8630087707d6144b31f814e2f0cce3e464a51a84ea1d405c90fe81d7b3cd"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk09.jpg",
+    "dest": "gfx-orig/arc/eve_yuk09.jpg",
+    "sha256": "23af9c25e30f853fc9355c24566acfc3c489e270b96e610ac768c01e1a97bb4d"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk10.jpg",
+    "dest": "gfx-orig/arc/eve_yuk10.jpg",
+    "sha256": "c1f950546418bb564c447be6299bd35d60917d4cf9e2ebe8ccca525d392d7515"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk10_2.jpg",
+    "dest": "gfx-orig/arc/eve_yuk10_2.jpg",
+    "sha256": "af217b231c12ecd9b5389da0308c6fc389ed684301a4e4b13367ab97587ad9f1"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk11.jpg",
+    "dest": "gfx-orig/arc/eve_yuk11.jpg",
+    "sha256": "95f52986d0d680b14114f379a02be15fa909d50a9023d34be695178c484ae209"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "eve_yuk11_2.jpg",
+    "dest": "gfx-orig/arc/eve_yuk11_2.jpg",
+    "sha256": "0d3e4043ac9db15cef5c6a97f7293406ba6d452671ceb53ee8997c2c78d53462"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_car01.jpg",
+    "dest": "gfx-orig/arc/h_car01.jpg",
+    "sha256": "1e830fe158524a656a6ed9f30b94200468a22a95b98dfc1b4964115431383b56"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_chi01.jpg",
+    "dest": "gfx-orig/arc/h_chi01.jpg",
+    "sha256": "bf44f71e69f34f96ec98c51bd4668183888f2f87f70fa371f4799fa572eb6400"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_chi02.jpg",
+    "dest": "gfx-orig/arc/h_chi02.jpg",
+    "sha256": "98a867577d7245f2a7efd000fdce6355b8d9e5d1e18b89fbadd002c40f7f5768"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_chi03_1.jpg",
+    "dest": "gfx-orig/arc/h_chi03_1.jpg",
+    "sha256": "353ab53aca7ad51156a2334640d767742a4bf796a510010da2a82dacb6152b18"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_chi03_2.jpg",
+    "dest": "gfx-orig/arc/h_chi03_2.jpg",
+    "sha256": "0ff4409070ce9157b682b082d7433b305c2115b594a30b250747c69fb8d5aef0"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_kas01.jpg",
+    "dest": "gfx-orig/arc/h_kas01.jpg",
+    "sha256": "cdd8584645acc2ec2e0549883f59f3101b12a7b962ef4f9345e4ddcc00d2f874"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_kas02_1.jpg",
+    "dest": "gfx-orig/arc/h_kas02_1.jpg",
+    "sha256": "a9826970a6643c3ecfecd251923b5ec2d9fd3207dabbb4188284575715e26929"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_kas02_2.jpg",
+    "dest": "gfx-orig/arc/h_kas02_2.jpg",
+    "sha256": "62e0cac330a814395ecd8a043acdf49e7f7263691ebebc4e8d506a92a5edf00b"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_kas03_1.jpg",
+    "dest": "gfx-orig/arc/h_kas03_1.jpg",
+    "sha256": "ad7cdb9dc7b75f5742d860e5ef53a09d087722fac48b3829e26b044c0811c4b0"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_kas03_2.jpg",
+    "dest": "gfx-orig/arc/h_kas03_2.jpg",
+    "sha256": "1c7cfbc3764defd444cf92751cb6ad33beb757bc8460878b9978c3939f61618f"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_mik01.jpg",
+    "dest": "gfx-orig/arc/h_mik01.jpg",
+    "sha256": "a56a58e5bdffb15632dd16d041cdb46e0e694e4701bfeece46610cab8f5b1b63"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_mik02.jpg",
+    "dest": "gfx-orig/arc/h_mik02.jpg",
+    "sha256": "35a28544d0c3e770de3bc8bee0ab58d3c909fed630963c79a0b82cdae3cc7591"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_mik03.jpg",
+    "dest": "gfx-orig/arc/h_mik03.jpg",
+    "sha256": "3907777c403e4805605242a25deebdde2b94fead84a6cbf8e0f711e589496086"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_mil01_1.jpg",
+    "dest": "gfx-orig/arc/h_mil01_1.jpg",
+    "sha256": "024c4fa379da8bfdddf2c6c6232207445e1f9bd3972951bb623497d3f6d6abb5"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_mil01_2.jpg",
+    "dest": "gfx-orig/arc/h_mil01_2.jpg",
+    "sha256": "2837f65f78962264b8c0ec86af267c065a5cd1fe81c406b64a424a513bd7d40b"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_mil02.jpg",
+    "dest": "gfx-orig/arc/h_mil02.jpg",
+    "sha256": "e6f1440e81c2a58f2b9b168978f68b14275a021f22f374b220fcea9d81c1001c"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_mil03.jpg",
+    "dest": "gfx-orig/arc/h_mil03.jpg",
+    "sha256": "1e602c599f3c67d9b65f40b44f2d4fcf380d2ce64fe0c459b307276b1082df1c"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_nat01_1.jpg",
+    "dest": "gfx-orig/arc/h_nat01_1.jpg",
+    "sha256": "262102b6d727aebdcb24555ec3cc3058436dd6ff67bc8241e416f4c09272097b"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_nat01_2.jpg",
+    "dest": "gfx-orig/arc/h_nat01_2.jpg",
+    "sha256": "db643c6fb424a421bf95e4934979bf2be5be3e1b4caf88b48c549420698edb24"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_nat02.jpg",
+    "dest": "gfx-orig/arc/h_nat02.jpg",
+    "sha256": "cf6c49dcf2268a40f603c6b0324084b9960f0bd533598962cb00109c70fb05b1"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_nat03.jpg",
+    "dest": "gfx-orig/arc/h_nat03.jpg",
+    "sha256": "621cf4cffc2a6c86ca1671339c2118d1442d99894aba946c80684a5a6b962119"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_nat04.jpg",
+    "dest": "gfx-orig/arc/h_nat04.jpg",
+    "sha256": "0e9c9641330bf4e7219ad91217d6683c237f904fdb080ab178c6602f00875bef"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_nat05.jpg",
+    "dest": "gfx-orig/arc/h_nat05.jpg",
+    "sha256": "9c2c2d9ad88b1aa69c38234427fcea0c500b8eeb7d2061e85e8db70785bddc11"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_nat06.jpg",
+    "dest": "gfx-orig/arc/h_nat06.jpg",
+    "sha256": "b4b802b190d18b7136a7b2749f7155465b31b35b85bda614833d8fac569f7029"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_sat01.jpg",
+    "dest": "gfx-orig/arc/h_sat01.jpg",
+    "sha256": "a7ec1945498da97a668b4f2beb2d3768901b400e8bef302f7c16bda471457096"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_sat01_2.jpg",
+    "dest": "gfx-orig/arc/h_sat01_2.jpg",
+    "sha256": "306b6c0d7eae79f0ec9e8368123b55ea3f929f4dff261cebfc845dd21514193b"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_sat03.jpg",
+    "dest": "gfx-orig/arc/h_sat03.jpg",
+    "sha256": "c4f3e1022fe53041139d11876f6fd1cc6350edc05c57bfa12ca3e609f6ce36b6"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_sat04.jpg",
+    "dest": "gfx-orig/arc/h_sat04.jpg",
+    "sha256": "306500903d0185c70fe410875811a7b4d7d9f66f6202a93f986b5902c09c71e6"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_sat05_1.jpg",
+    "dest": "gfx-orig/arc/h_sat05_1.jpg",
+    "sha256": "841a5c6db511a4cdc293fb568b53fe1aefee4a4d8a11ffdb9b454f598ed970c0"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_sat05_2.jpg",
+    "dest": "gfx-orig/arc/h_sat05_2.jpg",
+    "sha256": "5c959d501f7c97535140695946418d78613431b8664df24928c6e5fd8733e0bc"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_sat06.jpg",
+    "dest": "gfx-orig/arc/h_sat06.jpg",
+    "sha256": "94a44c9104ea4f98a13afab904c2f866cc5c964f9715d8b952594eadce579c61"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_sat07.jpg",
+    "dest": "gfx-orig/arc/h_sat07.jpg",
+    "sha256": "e76b6dfaa9554f62fdb9f9bc6cd0e9c1ed110e8cc56bb2db26105b1f2df705d5"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk01.jpg",
+    "dest": "gfx-orig/arc/h_yuk01.jpg",
+    "sha256": "070bd3693286771bccc08b7058158cee1eb9cd6dee8593d678b92f243456960b"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk02.jpg",
+    "dest": "gfx-orig/arc/h_yuk02.jpg",
+    "sha256": "ff0593ed213ede7ac4592dde75767ba0286d747323f4a1b1305e2313ee1a0799"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk03.jpg",
+    "dest": "gfx-orig/arc/h_yuk03.jpg",
+    "sha256": "b0034ccd561ab357aeade575cb1a87312d59fdeddad1a8ec474daceaf4a4c19b"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk04_1.jpg",
+    "dest": "gfx-orig/arc/h_yuk04_1.jpg",
+    "sha256": "717e529f16b9132093b4a5c5c738b2f14811826c7ae56a8152f81c1a03e6c853"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk04_2.jpg",
+    "dest": "gfx-orig/arc/h_yuk04_2.jpg",
+    "sha256": "c3de7ecec2a3480338877269cd21b2c9da3e9ae399c4c257a8254c019576735e"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk05.jpg",
+    "dest": "gfx-orig/arc/h_yuk05.jpg",
+    "sha256": "7eddd0d02c743ed29e789c5be0b51d8f2a97861322f73bf482a1b041873b6c3e"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk06_1.jpg",
+    "dest": "gfx-orig/arc/h_yuk06_1.jpg",
+    "sha256": "3e801b1a21d5bde58cb951c91deb97776ef28fa8f7af34649dcdae5b65963c85"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk06_2.jpg",
+    "dest": "gfx-orig/arc/h_yuk06_2.jpg",
+    "sha256": "36fb342241b9f3101a9d6534a26df3caed29763ec2155d9232ede21d031fdd65"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk07_1.jpg",
+    "dest": "gfx-orig/arc/h_yuk07_1.jpg",
+    "sha256": "65f4ea0acb5a5245e3dac6a6323b267f10c99aaf8376c4e4cf161d483b3ea4b1"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk07_2.jpg",
+    "dest": "gfx-orig/arc/h_yuk07_2.jpg",
+    "sha256": "7cc2919f66e2732dd93a5ff92227e53fffca9547cf4ccc9e6f477d5d154ee03a"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk08_1.jpg",
+    "dest": "gfx-orig/arc/h_yuk08_1.jpg",
+    "sha256": "4ffbc82939eabdf557b16e5e61806753b6a5a3ff207f9943c60ce06aba5b6afd"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "h_yuk08_2.jpg",
+    "dest": "gfx-orig/arc/h_yuk08_2.jpg",
+    "sha256": "e6e16b6da4bed640161124f262ed8708ea8731608f511ba4573d1a98c920f020"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "red.jpg",
+    "dest": "gfx-orig/arc/red.jpg",
+    "sha256": "5c1f9b2771ac237f401301c9657d46749089d17a6409a2f7177473fa6d271779"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "red2.jpg",
+    "dest": "gfx-orig/arc/red2.jpg",
+    "sha256": "e5342c6b8dc7bec9bfede49be3c6e26c62d31f14e756d64c906fe6ca6fc6a0c7"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_00000.jpg",
+    "dest": "gfx-orig/arc/tati_00000.jpg",
+    "sha256": "560e8f5bfc2d108c8a7ce9641fbc1ffd5ccb4bc6071182349eb732de0626bcb9"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_car01.jpg",
+    "dest": "gfx-orig/arc/tati_car01.jpg",
+    "sha256": "ec9716fe0a41f46bfc5c8b707e699a91b4646abb922c0465731e012248ef0f52"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_chi01.jpg",
+    "dest": "gfx-orig/arc/tati_chi01.jpg",
+    "sha256": "f48dc835db21bf9a69555c0497ef09fd20aa8abcfd11580a230bc9b86078f44f"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_kas01.jpg",
+    "dest": "gfx-orig/arc/tati_kas01.jpg",
+    "sha256": "5c7c109a96a094a8c879df3407dd810fc8b82abf9df3340e5ad27ed459e07c26"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_kas02.jpg",
+    "dest": "gfx-orig/arc/tati_kas02.jpg",
+    "sha256": "fa3310379da0884bee666959de4d9f23221615414ee97d2a447a35c9519c8765"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_kas04.jpg",
+    "dest": "gfx-orig/arc/tati_kas04.jpg",
+    "sha256": "729d1585b98888c2ffef22da0b464aba00c81e35328c9347c7dd8a0b8d991f13"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_mas01.jpg",
+    "dest": "gfx-orig/arc/tati_mas01.jpg",
+    "sha256": "329940fa32c6a30705a660f8156af8d0307d1410b7482202b6bc210f7b16a0a5"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_mik01.jpg",
+    "dest": "gfx-orig/arc/tati_mik01.jpg",
+    "sha256": "3eaa21d599153d5d63a16caa6c09887951815c29923f0623010f0e1c6d01996e"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_mil01.jpg",
+    "dest": "gfx-orig/arc/tati_mil01.jpg",
+    "sha256": "a3c199f60f7adedf6377103d67c2d10f4e9526939cf4f51b4c0e27931449b693"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_nat01.jpg",
+    "dest": "gfx-orig/arc/tati_nat01.jpg",
+    "sha256": "56f75168879517428f4ffdb2f3675acff548124ff91c10396d9323f12b793840"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_nat02.jpg",
+    "dest": "gfx-orig/arc/tati_nat02.jpg",
+    "sha256": "8bcfa74684adc68739eb2f0cd6c3e1c0791e70e0d656381380f7bc1a174cd07a"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_nat03.jpg",
+    "dest": "gfx-orig/arc/tati_nat03.jpg",
+    "sha256": "a048b12a19a7021dafec0fe3195331a48ee26a9161b452af45f54129e0e78086"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_nat04.jpg",
+    "dest": "gfx-orig/arc/tati_nat04.jpg",
+    "sha256": "5c3c332b96f4fcf2cbd24520aeffb0926f0b3ae025ef486896b7a89e59fb4353"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_nat05.jpg",
+    "dest": "gfx-orig/arc/tati_nat05.jpg",
+    "sha256": "b83f6f5244221e6a666f0e3b0387df76c60c1ac1c2775a28252fadaa568a8e06"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_oya01.jpg",
+    "dest": "gfx-orig/arc/tati_oya01.jpg",
+    "sha256": "2c48526fc3ec7682026958ec05cb10538340c644f088f3bafdd1440b2ba500d9"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_sat01.jpg",
+    "dest": "gfx-orig/arc/tati_sat01.jpg",
+    "sha256": "a9370016228561dfca3e9ce6d012dadbab21e3aa959445f5f10c999e6e25be1e"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_sat02.jpg",
+    "dest": "gfx-orig/arc/tati_sat02.jpg",
+    "sha256": "945350a5800a0efe678c93239ecf4a3e73af8c98563269dae56cbcf81f7b85a9"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_sat03.jpg",
+    "dest": "gfx-orig/arc/tati_sat03.jpg",
+    "sha256": "558ed53fbcc08fedb7b86af5419b78d340ce156aedafa8ead99fa971ad4bb29f"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_yuk01.jpg",
+    "dest": "gfx-orig/arc/tati_yuk01.jpg",
+    "sha256": "51a6332bc884d5f8fe565790fbe10346799d3755e2914138923f43f17664446e"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_yuk02.jpg",
+    "dest": "gfx-orig/arc/tati_yuk02.jpg",
+    "sha256": "5ed00c9b50c530bb3e2510353ff8bf55bef6f6a4debd75d228d4de0037f101bb"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "tati_yuk03.jpg",
+    "dest": "gfx-orig/arc/tati_yuk03.jpg",
+    "sha256": "da9684ca544afae254595290ca158e4af8cbbaa7a052abe7fe2745c96ac8b2e0"
+   },
+   {
+    "archive": "arc.nsa",
+    "entry": "white.jpg",
+    "dest": "gfx-orig/arc/white.jpg",
+    "sha256": "fe57dc860c6c4f54af6fba2d9a22a27c0a72effc29cbe9f2fe7dd80d512c0794"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0317.jpg",
+    "dest": "gfx-orig/arc1/0317.jpg",
+    "sha256": "27c02494b890bf5852c202479a01b5d04b53082de9a5e36dcf6e013b2bf266c2"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0318.jpg",
+    "dest": "gfx-orig/arc1/0318.jpg",
+    "sha256": "1f57c1643fadb42ff2d008ddfa1449326c60bf0a5851001d25274550a02dac33"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0319.jpg",
+    "dest": "gfx-orig/arc1/0319.jpg",
+    "sha256": "b47499ea77efd3669d9e8d9acf6b62bc6e2c0f3c34f69c8b4a609d9e12356486"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0320.jpg",
+    "dest": "gfx-orig/arc1/0320.jpg",
+    "sha256": "5b78e8a144935b5f1849219b720a6a0f11a5a436095eec93ea3512c304ab7d85"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0321.jpg",
+    "dest": "gfx-orig/arc1/0321.jpg",
+    "sha256": "4f935743250aab3806a753cbfb5cbc7e2b688f421c28eda76338e2fdb204eb17"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0322.jpg",
+    "dest": "gfx-orig/arc1/0322.jpg",
+    "sha256": "0f72cb61c04958260b0a92f6f1b3a215c411e94ccef49b46e8ca4f5f641a7a70"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0323.jpg",
+    "dest": "gfx-orig/arc1/0323.jpg",
+    "sha256": "4074e191ced484c1ea49006ad37383b946d6f7de975d1c7d2a38aa3e54b2f50e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0324.jpg",
+    "dest": "gfx-orig/arc1/0324.jpg",
+    "sha256": "ec50e0c2e7ee8beb94a9184a05e2d71f1c484df43abd8cc1bf4f8096d3deeef4"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0325.jpg",
+    "dest": "gfx-orig/arc1/0325.jpg",
+    "sha256": "31f97b516e0287664ce4384459764052d071fc8c60b513550754edba61c32100"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0326.jpg",
+    "dest": "gfx-orig/arc1/0326.jpg",
+    "sha256": "698cd5b24c5a406c013889fa08364eccc700ab4a72533b3d765a60d17f251835"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0327.jpg",
+    "dest": "gfx-orig/arc1/0327.jpg",
+    "sha256": "b0c9d0c68c0e7930da2d635fc079ec121da1a94602f302be39e5f96341072247"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0328.jpg",
+    "dest": "gfx-orig/arc1/0328.jpg",
+    "sha256": "a2505bedfe2b737da8572637c82fd1bb606551dc4e29f4b5bb653f82bfd2d5e8"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0329.jpg",
+    "dest": "gfx-orig/arc1/0329.jpg",
+    "sha256": "00b8088af6642064ddde8d39772d155a010be9af6e84ef136f4451e2cd0dfd5d"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0330.jpg",
+    "dest": "gfx-orig/arc1/0330.jpg",
+    "sha256": "d1e5dffafdea57c21d9fcfa2b885111f82f6a1fa9146c246fde914f17dd4aeff"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "0331.jpg",
+    "dest": "gfx-orig/arc1/0331.jpg",
+    "sha256": "53fcc6ff0a5ae63703803cde7cf8ee709f52f3cdc0b1d18d08f021398800ef6b"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_system1.jpg",
+    "dest": "gfx-orig/arc1/bg_system1.jpg",
+    "sha256": "7e2d2277744eef271a292f9833898078d10643d8c36fa6bf7bde0d3a7629ffa4"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_system2.jpg",
+    "dest": "gfx-orig/arc1/bg_system2.jpg",
+    "sha256": "69f90744c189cc4db88683dda1272c0cefcc51dbbfc09c535250eb50e6bce7ec"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemdef.jpg",
+    "dest": "gfx-orig/arc1/bg_systemdef.jpg",
+    "sha256": "1bed1ef019e38b26899c901431a4d11bf51fab7fafd432b50f28fcfbd2fd9a18"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemdef_2.jpg",
+    "dest": "gfx-orig/arc1/bg_systemdef_2.jpg",
+    "sha256": "7bac3cd7bae571f93c3a778741640f630aa2a45922e538b47c01de6276c1c1c1"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemload01.jpg",
+    "dest": "gfx-orig/arc1/bg_systemload01.jpg",
+    "sha256": "4625cda316f95ffb7b01c63fd8713999a9037ebe89552b168d9755e576bd27ab"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemload02.jpg",
+    "dest": "gfx-orig/arc1/bg_systemload02.jpg",
+    "sha256": "b446644ff3ed67c1d20042ef30804cf7af27d1d9f032d47f9417ebf9a0c451a6"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemload03.jpg",
+    "dest": "gfx-orig/arc1/bg_systemload03.jpg",
+    "sha256": "e1731596c1d732d66958751953e76e6fca2ef6c3e729c382c56fd4b37b89f8c9"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemload04.jpg",
+    "dest": "gfx-orig/arc1/bg_systemload04.jpg",
+    "sha256": "3237633010ddb1b25939b4db98835c161f53f7344480f583790a289943cf9ee6"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemload05.jpg",
+    "dest": "gfx-orig/arc1/bg_systemload05.jpg",
+    "sha256": "2b36618a5db24c969c194e722d77fbd1969dc3ec8170dbe8569a24372efd5ffb"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemload06.jpg",
+    "dest": "gfx-orig/arc1/bg_systemload06.jpg",
+    "sha256": "f114aeffb24ff5c7ea52f588263ead1244fcfd0b94732fef1e03e4c2b9eed9ba"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemload07.jpg",
+    "dest": "gfx-orig/arc1/bg_systemload07.jpg",
+    "sha256": "25d817061e116e3d3fff84f49716e5f8729e6506241e35e913ecd4ef6876e6c2"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemload08.jpg",
+    "dest": "gfx-orig/arc1/bg_systemload08.jpg",
+    "sha256": "8382b384c700061ebde7487f9e1f525a9d0e0fca9149ca300aba235a68706a95"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemload09.jpg",
+    "dest": "gfx-orig/arc1/bg_systemload09.jpg",
+    "sha256": "ccfb0e3a7fdcecb2591da3b2f8d062e425db4b02f572ab641708dc5dbaddb7e5"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemload10.jpg",
+    "dest": "gfx-orig/arc1/bg_systemload10.jpg",
+    "sha256": "826353a13654119db1020e3c8622fbb2620496a3e28a8df2a7a52da11935a6c2"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemsave01.jpg",
+    "dest": "gfx-orig/arc1/bg_systemsave01.jpg",
+    "sha256": "a088306c8cb272dcdb706f9958c5b13cedf049cd45f58911c96452db544d80de"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemsave02.jpg",
+    "dest": "gfx-orig/arc1/bg_systemsave02.jpg",
+    "sha256": "186b30b23b68676ce3116802a0c129d493f94b5c310ac3172ae79663a84efe92"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemsave03.jpg",
+    "dest": "gfx-orig/arc1/bg_systemsave03.jpg",
+    "sha256": "0148baf72ef6f662c6a2b53fb1ee79801681b71286f14b7b1cd3af8a62dcb59e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemsave04.jpg",
+    "dest": "gfx-orig/arc1/bg_systemsave04.jpg",
+    "sha256": "a4682452bb3466c868b7c39519be9d45273b38e92fd4eae4ac099df62852d8fa"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemsave05.jpg",
+    "dest": "gfx-orig/arc1/bg_systemsave05.jpg",
+    "sha256": "5161f04fb3113687dac96fc5cd845ad10d0321fbb4609213fdbcabf11282a7ff"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemsave06.jpg",
+    "dest": "gfx-orig/arc1/bg_systemsave06.jpg",
+    "sha256": "2cc9c8bd20904733deb20bea01976a2ab17b2f86deeca4a16062193a97aba9a7"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemsave07.jpg",
+    "dest": "gfx-orig/arc1/bg_systemsave07.jpg",
+    "sha256": "03aeb0cca17e03fa31b110f916503e1904b70c3d4fc9f69259ca7f1a39de9d4c"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemsave08.jpg",
+    "dest": "gfx-orig/arc1/bg_systemsave08.jpg",
+    "sha256": "d7eca7dfaf3a58640657d5569bb77c0c1d6828ff7db1015632baeeab9c3d9147"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemsave09.jpg",
+    "dest": "gfx-orig/arc1/bg_systemsave09.jpg",
+    "sha256": "d77ee1fce01bf9e822ad2c6470af9432a6e08f194e258ce367e0137a72e1c961"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "bg_systemsave10.jpg",
+    "dest": "gfx-orig/arc1/bg_systemsave10.jpg",
+    "sha256": "bf31376e6067963ccf1852cc4699ccb3ab1087db9330e8885acca8dd161039e9"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn01.jpg",
+    "dest": "gfx-orig/arc1/btn01.jpg",
+    "sha256": "f3ebeabec158d3bde6944e8fda9587d4984a3d94267c809beb2d733a466e6b16"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn02.jpg",
+    "dest": "gfx-orig/arc1/btn02.jpg",
+    "sha256": "14287c4815c3a07be921ace5b4717dc30d94ddc0bff868055ef7242a749e58df"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn03.jpg",
+    "dest": "gfx-orig/arc1/btn03.jpg",
+    "sha256": "997f20ecf5b3cf4c59abc419005a84a0d83a1d57e0a93e95349cea074f75b5e0"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn04.jpg",
+    "dest": "gfx-orig/arc1/btn04.jpg",
+    "sha256": "584aadf24d2b82632aa36da366f3c942cfec9834ee28545bd7d791037c66be83"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn_load_back.jpg",
+    "dest": "gfx-orig/arc1/btn_load_back.jpg",
+    "sha256": "da2684e3f04fc904e855d10198faa6ece7517e5fd05a2774c272c62e8ad9c3d1"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn_load_left.jpg",
+    "dest": "gfx-orig/arc1/btn_load_left.jpg",
+    "sha256": "93ee34606e29d721ee2043c5b3b8d17f9327cc42856ac37e84d5b42ca507d698"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn_load_no.jpg",
+    "dest": "gfx-orig/arc1/btn_load_no.jpg",
+    "sha256": "a908440f449436e6249cee5085401b1b584b8bd639f1c22764f38ec750c80274"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn_load_right.jpg",
+    "dest": "gfx-orig/arc1/btn_load_right.jpg",
+    "sha256": "7752430c5d632e23da3929e7d343cc3875565958f7c2b3b19c1d3aefa6534d3d"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn_load_yes.jpg",
+    "dest": "gfx-orig/arc1/btn_load_yes.jpg",
+    "sha256": "7ffc97da88738790cb804343eb4325bcd5ee74b30f3f95cd2dc1a8be6d4ea0c5"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn_save_back.jpg",
+    "dest": "gfx-orig/arc1/btn_save_back.jpg",
+    "sha256": "00f6a83fe54f73cb106b0222719fb0f161cbb662652332f375d24597cc944e65"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn_save_left.jpg",
+    "dest": "gfx-orig/arc1/btn_save_left.jpg",
+    "sha256": "0339f346308ac841b0127b0eb857967f5d70da87182f8f7755db5942f2e9fd01"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn_save_no.jpg",
+    "dest": "gfx-orig/arc1/btn_save_no.jpg",
+    "sha256": "83a77a591a3ac476317c96beafe7bf70581ababc34d1edf5cbb838cf62774f04"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn_save_right.jpg",
+    "dest": "gfx-orig/arc1/btn_save_right.jpg",
+    "sha256": "8b8c1f985a004ec57e8d5f3c9cbc88a06994ad5135f9a921e8fb343d16092a7e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btn_save_yes.jpg",
+    "dest": "gfx-orig/arc1/btn_save_yes.jpg",
+    "sha256": "7d1c044567ab1209e6907d68a938b96e9c19a64ff3b1d5825fa7de811208eae3"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btnmes01.jpg",
+    "dest": "gfx-orig/arc1/btnmes01.jpg",
+    "sha256": "236eff4a1bef8997f24e9a7f42a1cd2eadde76d5013002f8f1f98ef5ffd8b7b6"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btnmes02.jpg",
+    "dest": "gfx-orig/arc1/btnmes02.jpg",
+    "sha256": "5aabaf81410edc4115d16df4cafd717402db26fa25409c49c6df7f7eaa0ba38a"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btnmes03.jpg",
+    "dest": "gfx-orig/arc1/btnmes03.jpg",
+    "sha256": "a98704f27cc02ac99206152787dd19cea7a8e965e0b225c1a9d0204b2a7441ab"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btnmes04.jpg",
+    "dest": "gfx-orig/arc1/btnmes04.jpg",
+    "sha256": "d9c1b43fc53605dc316fba42ebd8d25524cae9522281f21fec157161bf0bbc2a"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "btnmes05.jpg",
+    "dest": "gfx-orig/arc1/btnmes05.jpg",
+    "sha256": "de44e367a57acccb73538e9968893403890e9167fc305d06d2bcabd77423fe7b"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_chi01.jpg",
+    "dest": "gfx-orig/arc1/cg_chi01.jpg",
+    "sha256": "c8126481921373f0b420c1b08d4e681f2331c8584a1b3608db6f5174f65f0121"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_chi02.jpg",
+    "dest": "gfx-orig/arc1/cg_chi02.jpg",
+    "sha256": "ace120167a176ca7ff163fe3a7a90f50855f66222d2da6e9686344fa77be4b14"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_chi03.jpg",
+    "dest": "gfx-orig/arc1/cg_chi03.jpg",
+    "sha256": "4090dab5864a9fa7be4a238ec39a93b9e79fc6a9e21bd20d12a46654220a17c6"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_huta.jpg",
+    "dest": "gfx-orig/arc1/cg_huta.jpg",
+    "sha256": "d3dfd6a57314dd4c43b3c47a7ae27d7c0f9b46bc342854ea135befe25d9cf4ba"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_kas01.jpg",
+    "dest": "gfx-orig/arc1/cg_kas01.jpg",
+    "sha256": "72e96be283c8d910f29ae840d31c3b5d05183d875b37b4ccc8feabf54bc1f1dc"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_kas02.jpg",
+    "dest": "gfx-orig/arc1/cg_kas02.jpg",
+    "sha256": "e40f932edcf4e4a66554e23dd30dc2926422535afb3e1ce0786dcf87a1722033"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_kas03.jpg",
+    "dest": "gfx-orig/arc1/cg_kas03.jpg",
+    "sha256": "c05c76445ccc828324067f404c55cd71c9ffa139a9b57d2f854468cf8c53850a"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_mil01.jpg",
+    "dest": "gfx-orig/arc1/cg_mil01.jpg",
+    "sha256": "347827fbcbbc336a8a9935d50733a0b9b4adbc38ef9260c16f1914167adbbc68"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_mil02.jpg",
+    "dest": "gfx-orig/arc1/cg_mil02.jpg",
+    "sha256": "0daea5f847ff3d4ad77a4a40510c21efda0e1d52b43f4c70ee0d0ad6b20f1982"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_mil03.jpg",
+    "dest": "gfx-orig/arc1/cg_mil03.jpg",
+    "sha256": "4dec58fb0da1d493338cdc17559efedf31c05d7ee951d7fd4e1b0da6879fff53"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_nat01.jpg",
+    "dest": "gfx-orig/arc1/cg_nat01.jpg",
+    "sha256": "99e9a7833f53639fc4537a4ac749989bbcfc8d27ac1dafd0976b5fbb92910646"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_nat02.jpg",
+    "dest": "gfx-orig/arc1/cg_nat02.jpg",
+    "sha256": "3d1d68228bca080385efdd9ed8d800f4ced2969366d36bb49fc21c21c137b110"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_nat03.jpg",
+    "dest": "gfx-orig/arc1/cg_nat03.jpg",
+    "sha256": "421eb58784dbfc450fec19e32b9c247d660ae469054787602e72369af4be2c29"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_sat01.jpg",
+    "dest": "gfx-orig/arc1/cg_sat01.jpg",
+    "sha256": "36c4f538fee4dcdc88b2a85e47276eae051c4e78ad0efdccb6b98af915bf1f48"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_sat02.jpg",
+    "dest": "gfx-orig/arc1/cg_sat02.jpg",
+    "sha256": "15ca07cfc07850dc5985db57a595c7341d9b15f7cf6782abf6399418f1ffbfbb"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_sat03.jpg",
+    "dest": "gfx-orig/arc1/cg_sat03.jpg",
+    "sha256": "46d89180d8a82e4123f545843d9327d85388c20b54cfc5d23b628cc844ee7c99"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_yuk01.jpg",
+    "dest": "gfx-orig/arc1/cg_yuk01.jpg",
+    "sha256": "8d6757c029317e1704c33186e00239107aab93ae66d715fdd7df66a7bd0df012"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_yuk02.jpg",
+    "dest": "gfx-orig/arc1/cg_yuk02.jpg",
+    "sha256": "c3c4491b16de398788e5d6218b089dedc60fed7dac39d375197da20ff00b0317"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cg_yuk03.jpg",
+    "dest": "gfx-orig/arc1/cg_yuk03.jpg",
+    "sha256": "e5cbcc5a3ac59350aff028e1dc525d68c4bf635bfef2a9c3147cd06c0a0d67b0"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cursor_down_off.jpg",
+    "dest": "gfx-orig/arc1/cursor_down_off.jpg",
+    "sha256": "e903463e565fbf430c5abd039c99385eb150718bb724ff799ededf9475527171"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cursor_down_on.jpg",
+    "dest": "gfx-orig/arc1/cursor_down_on.jpg",
+    "sha256": "533a82400eafb2fc6438222a149ae51e85a55e964adbdd83d65f35d8436ebd93"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cursor_up_off.jpg",
+    "dest": "gfx-orig/arc1/cursor_up_off.jpg",
+    "sha256": "4c2efd21fcf469fe6accf4540aaf1f88f1e4e9921afc55e55d54ec2af444df45"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "cursor_up_on.jpg",
+    "dest": "gfx-orig/arc1/cursor_up_on.jpg",
+    "sha256": "46933b2481a4a235fd0f15b6cb09866f5a566a9447aaa8d3f2f27ad04deaa32a"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0000.jpg",
+    "dest": "gfx-orig/arc1/date_0000.jpg",
+    "sha256": "62c78f27236f9b39bbf8d4458953dca4483781142fb849900733505b63850829"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0301.jpg",
+    "dest": "gfx-orig/arc1/date_0301.jpg",
+    "sha256": "074e518ee9b9b3d64418db48df82482aee3b3307170a2f77b027483382e0fb22"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0317.jpg",
+    "dest": "gfx-orig/arc1/date_0317.jpg",
+    "sha256": "ee061e3153baf4a145d4af21d5bcb3d0f82591ef767272f23a0372abc9784058"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0318.jpg",
+    "dest": "gfx-orig/arc1/date_0318.jpg",
+    "sha256": "5c76ee5280cd3ea785e28b4d209ad33be5604e9d6406126dd34e61ae018a97a7"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0319.jpg",
+    "dest": "gfx-orig/arc1/date_0319.jpg",
+    "sha256": "42b230ca68daa8e3923f81cee8ce555880f569615bf54057b9b61cdb4e32a5c1"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0320.jpg",
+    "dest": "gfx-orig/arc1/date_0320.jpg",
+    "sha256": "de81ba27634129bcba00409ef38f04dc0f06f7bd7d5aff6789dae1ae84f04f8e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0321.jpg",
+    "dest": "gfx-orig/arc1/date_0321.jpg",
+    "sha256": "a17efee2499f8d97d9ff5d53b030679be39369a641208fc8d5ca8f45dbd22675"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0322.jpg",
+    "dest": "gfx-orig/arc1/date_0322.jpg",
+    "sha256": "85993a67904c98bb2b7a130633b0772a963d3e1d9b1c29e8f167097ce0aef350"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0323.jpg",
+    "dest": "gfx-orig/arc1/date_0323.jpg",
+    "sha256": "5dad2b10874607fdf25296affc62906112b27cbce63a961e9d445ee78c49dfc7"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0324.jpg",
+    "dest": "gfx-orig/arc1/date_0324.jpg",
+    "sha256": "e6d78a5f4e51298a3a22de267309892a51c4b10895aa03eb55baa8c097190916"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0325.jpg",
+    "dest": "gfx-orig/arc1/date_0325.jpg",
+    "sha256": "0e5b5b4a111161bbd4c697c244ab48f6338fab6128c93ac5c5eb168a51329390"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0326.jpg",
+    "dest": "gfx-orig/arc1/date_0326.jpg",
+    "sha256": "a4b6ac24d635b3a7ed8e074e3037f27ac71602b91d2880a7b6ebe349ffcf2c2b"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0327.jpg",
+    "dest": "gfx-orig/arc1/date_0327.jpg",
+    "sha256": "d12143f70f7c5eb468f9c9bf96192f569c41af7e35ce97665910acd8e7fcb075"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0328.jpg",
+    "dest": "gfx-orig/arc1/date_0328.jpg",
+    "sha256": "7b3d71934d1dc5e4d408e98cd548b868f598148e5674c25347fee5920e53a4fe"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0329.jpg",
+    "dest": "gfx-orig/arc1/date_0329.jpg",
+    "sha256": "8dc17fa67cd1599f734cf91cb5a794892a14c90e793a73d9e6ba0fec4534e125"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0330.jpg",
+    "dest": "gfx-orig/arc1/date_0330.jpg",
+    "sha256": "f29b683bdbf02f9d89f0d4dadbc5cd3c560f233f9f6c1a4c604e04d58ca50e6b"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "date_0331.jpg",
+    "dest": "gfx-orig/arc1/date_0331.jpg",
+    "sha256": "633e87ae0c9538019784626218aeb1f1a5bc825d5473225dc200c097c58e8848"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "effect11.jpg",
+    "dest": "gfx-orig/arc1/effect11.jpg",
+    "sha256": "2fc54a611daf8558229e29c567ea45d9308984bb0ec2736def7ca55e8d41d532"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "effect12.jpg",
+    "dest": "gfx-orig/arc1/effect12.jpg",
+    "sha256": "ee141a867abd589e3ff71d27ed03a7a32819f3a0ccb55c155b5e8bac4616abfe"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "effect13.jpg",
+    "dest": "gfx-orig/arc1/effect13.jpg",
+    "sha256": "9416d676533c0f5c4621b03ee6d12add10d8dd6453965d2aab178587bd1a03b2"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "effect14.jpg",
+    "dest": "gfx-orig/arc1/effect14.jpg",
+    "sha256": "d83d1e4d912b98d772e1be2f0560e095dd5e0c8e920b303fc3d4ca038650d907"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "effect15.jpg",
+    "dest": "gfx-orig/arc1/effect15.jpg",
+    "sha256": "766592779da110a81ba0afb2fa46dd0dc3c46b773126e510a08e8df90c4bd758"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "effect16.jpg",
+    "dest": "gfx-orig/arc1/effect16.jpg",
+    "sha256": "9b76836ebea74cb0e8e1612a2dd52ed874e5988f0a55b83184a8177e04aae77e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "effect17.jpg",
+    "dest": "gfx-orig/arc1/effect17.jpg",
+    "sha256": "29f3002a9f5525189e651d6d7c1c98ef0b7339e87f356bcb739cb9af2f85b2d9"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "effect18.jpg",
+    "dest": "gfx-orig/arc1/effect18.jpg",
+    "sha256": "8cd25c67cb747fa43588b438b6dd9c1ab64612db7b72c09309c2211bf3f106e3"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem01.jpg",
+    "dest": "gfx-orig/arc1/mem01.jpg",
+    "sha256": "60d96a1c46ed2ce12131a1e4c102bf3b23609541f620bef25e2671970e0c6321"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem02.jpg",
+    "dest": "gfx-orig/arc1/mem02.jpg",
+    "sha256": "1066a0c04970ab04c340c6f1f03808161a85911cbd2c5d0ccf25ec3e4a7b1e3a"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem03.jpg",
+    "dest": "gfx-orig/arc1/mem03.jpg",
+    "sha256": "e2910d8327e7c125441115d9aed728ea12c1bef35af41a43de924a948e95f1a0"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem04.jpg",
+    "dest": "gfx-orig/arc1/mem04.jpg",
+    "sha256": "d08dfd11f4a77bca7a249390c528705b1fb1e807fb6d9c400c39660dda8b60cb"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem05.jpg",
+    "dest": "gfx-orig/arc1/mem05.jpg",
+    "sha256": "3c11f95b12004a01b221e60c5c09b79a16ee649f54bd1ed8dfaf630c97e9485b"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem06.jpg",
+    "dest": "gfx-orig/arc1/mem06.jpg",
+    "sha256": "8c32689edc43fd2df3b04134ced21721708b17b95d0bd1120d8950cbb2a7ea08"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem07.jpg",
+    "dest": "gfx-orig/arc1/mem07.jpg",
+    "sha256": "399f809e87efc3c22fb425bca3918a2b9e9444d3086d332a043880292134738a"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem08.jpg",
+    "dest": "gfx-orig/arc1/mem08.jpg",
+    "sha256": "4f53e246fad864f055ef07bc83d53a141901179399cd78a872cad17975b2e91b"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem09.jpg",
+    "dest": "gfx-orig/arc1/mem09.jpg",
+    "sha256": "d89ef93f4db37d5da1ab5ba816fc81eb1905a560b686a7cadb7dcf08f501bf3e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem10.jpg",
+    "dest": "gfx-orig/arc1/mem10.jpg",
+    "sha256": "b47b6c6f5d39ead44414437fe4a1f503f75bc3cc2bf0db8ee0e85021b4fe60a6"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem_1.jpg",
+    "dest": "gfx-orig/arc1/mem_1.jpg",
+    "sha256": "a801effe011aa4639c30e57b26b2c63f5345b3074b6945b079117c2ab90ee13c"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem_com01.jpg",
+    "dest": "gfx-orig/arc1/mem_com01.jpg",
+    "sha256": "0a4e9bfd715a1d13ef2d645a82feeb7c511b9c1160aaab380f606d36005faaee"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem_com02.jpg",
+    "dest": "gfx-orig/arc1/mem_com02.jpg",
+    "sha256": "d2b8355b4f5868579263dec69b9d80a52b7d7de3785978de908cba8384e47e99"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem_com03.jpg",
+    "dest": "gfx-orig/arc1/mem_com03.jpg",
+    "sha256": "f18b1acc373ad6b314b08e18034b879016b183fbaa16fd919c429eff8d4c7326"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem_com04.jpg",
+    "dest": "gfx-orig/arc1/mem_com04.jpg",
+    "sha256": "e52cd66c17c8b1876e1ec48ae76557389a2885fb8106e1de084e96a17391ee5a"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem_com05.jpg",
+    "dest": "gfx-orig/arc1/mem_com05.jpg",
+    "sha256": "0c1342773bfa74017315ec93050da7fdf20b0996658ac2aeea70b010a8678c12"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem_com06.jpg",
+    "dest": "gfx-orig/arc1/mem_com06.jpg",
+    "sha256": "eecd70a97f362a71840831977fa2b7dad33aaf31b4c93b0689a16fe4c8f71399"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem_com07.jpg",
+    "dest": "gfx-orig/arc1/mem_com07.jpg",
+    "sha256": "a701621e30b650b9c6b48fe87f8c7021908b15627af53973b18ed7b08688d95b"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem_com08.jpg",
+    "dest": "gfx-orig/arc1/mem_com08.jpg",
+    "sha256": "1f91da08fa8f6306587cff4b52b203e321659f95425f9b4297ff878a8720c49f"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "mem_com09.jpg",
+    "dest": "gfx-orig/arc1/mem_com09.jpg",
+    "sha256": "78cfa0191384393b0bd012e057be897cfaa2e043f5074312e082349a07e52c8b"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_icon_chi.jpg",
+    "dest": "gfx-orig/arc1/ps_icon_chi.jpg",
+    "sha256": "5bbc00c2f75e5bcc09b5c853e1dacb40c7448925456a384bb10b6ae5dd97fb8f"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_icon_dum1.jpg",
+    "dest": "gfx-orig/arc1/ps_icon_dum1.jpg",
+    "sha256": "c430d3243dd3329165204057e86ddc8545d222b2cabda1aed395e06e438e04a4"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_icon_kas.jpg",
+    "dest": "gfx-orig/arc1/ps_icon_kas.jpg",
+    "sha256": "9e1282467b092a4b8cb8a7fb516206415eb1560fe3a81cfd54b322957e10f230"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_icon_nat.jpg",
+    "dest": "gfx-orig/arc1/ps_icon_nat.jpg",
+    "sha256": "42a34031a4f1eeaf4a1de73fd27c6504e92236b717bd3ffa8ea217d21e6e1def"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_icon_sat.jpg",
+    "dest": "gfx-orig/arc1/ps_icon_sat.jpg",
+    "sha256": "04c476e9b22b157e14e6dde86e3c09fcbb7a53da6ae16c607c4829f1354e2de4"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_icon_yuk.jpg",
+    "dest": "gfx-orig/arc1/ps_icon_yuk.jpg",
+    "sha256": "c38d9f2c9d9d8083c39fa19d1fbe1b1fd63ffbbf95e3f3138afb6699101f512c"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_name_chi.jpg",
+    "dest": "gfx-orig/arc1/ps_name_chi.jpg",
+    "sha256": "6df5b5dd4ae1233971ce3f536c8c236d229d4ccd2748036841606ef87785cd57"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_name_kas.jpg",
+    "dest": "gfx-orig/arc1/ps_name_kas.jpg",
+    "sha256": "f4f821c5d2f5b7c65db3e47d2180546576e739a8f3190eaf09868e6addb20f1f"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_name_nat.jpg",
+    "dest": "gfx-orig/arc1/ps_name_nat.jpg",
+    "sha256": "9525d194783c97d395bb9f42eefba1b52642a6be0656548037b39066375ffe81"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_name_sat.jpg",
+    "dest": "gfx-orig/arc1/ps_name_sat.jpg",
+    "sha256": "dd5ceb8d9d1f6557558614c6c0b0f08de37aaae8e50ec65e9739be52bb7de6fe"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_name_yuk.jpg",
+    "dest": "gfx-orig/arc1/ps_name_yuk.jpg",
+    "sha256": "f8ff6b711da17464f52682a3f2cc661765100d59761ba6b38339af1d12b8e46b"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_posision.jpg",
+    "dest": "gfx-orig/arc1/ps_posision.jpg",
+    "sha256": "bf3ab1b6a5d1b0c3cadc79ed8bd272db0da79b67539ccb114b124839e2075899"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_sys.jpg",
+    "dest": "gfx-orig/arc1/ps_sys.jpg",
+    "sha256": "6536a45dfd3d96ccfa06522c9a63c720c0b137846659ffe9f784b8cf7c7c2f35"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_tati_chi.jpg",
+    "dest": "gfx-orig/arc1/ps_tati_chi.jpg",
+    "sha256": "ae30a9d7b12de18eadb27826d63c04b675246d0bdd10b0aac3e5c0643491428b"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_tati_kas.jpg",
+    "dest": "gfx-orig/arc1/ps_tati_kas.jpg",
+    "sha256": "7441ac81aefd3c1825815f19bb035ab8bef610d01a455111cb1d9d45b07c6cc9"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_tati_nat.jpg",
+    "dest": "gfx-orig/arc1/ps_tati_nat.jpg",
+    "sha256": "47ed97b4b45ab1d476d5dd6f559ca7138af14c8add85d07b301773a8fc7cb5fc"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_tati_sat.jpg",
+    "dest": "gfx-orig/arc1/ps_tati_sat.jpg",
+    "sha256": "6880728b1341a082f07a8dcb14ee3d43b54a5f6b22f5576a21d9436d70ca7947"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "ps_tati_yuk.jpg",
+    "dest": "gfx-orig/arc1/ps_tati_yuk.jpg",
+    "sha256": "0f5ffa870d75d2527506f998e19a0b2be5c04ce900b264c94cf76fa449155ebe"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_bg1.jpg",
+    "dest": "gfx-orig/arc1/sm_bg1.jpg",
+    "sha256": "9398188884d271db9b1b2abc475fded6b8e7bbd0180818c92db69db55dfe5833"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_bg2.jpg",
+    "dest": "gfx-orig/arc1/sm_bg2.jpg",
+    "sha256": "709b38f269d37632caf1fcfe905994e0e1e9ba0b46b1cd21506093cf31e68989"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_bg3.jpg",
+    "dest": "gfx-orig/arc1/sm_bg3.jpg",
+    "sha256": "cabda1365abbc5a630f21a665a1b7a8e03f7f60f46e932d0e44f158a898843db"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_bg4.jpg",
+    "dest": "gfx-orig/arc1/sm_bg4.jpg",
+    "sha256": "55dd2a501f75eeabf8e21eb32d118fda9486f4dda3600adc9924fd2d64825524"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com01.jpg",
+    "dest": "gfx-orig/arc1/sm_com01.jpg",
+    "sha256": "2caeddc117212a6447dd7b623abf4650589133426ac98ea9e786ef0d1648028e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com02.jpg",
+    "dest": "gfx-orig/arc1/sm_com02.jpg",
+    "sha256": "eb21c8710155ca563148a04c6abd8a4e3a1bc178a290e2ae74c794570a203dca"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com03.jpg",
+    "dest": "gfx-orig/arc1/sm_com03.jpg",
+    "sha256": "64834a3d0020f6164eeb54b8fb238093dedebc4156882f635d78327e4ce5169f"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com04.jpg",
+    "dest": "gfx-orig/arc1/sm_com04.jpg",
+    "sha256": "b57cbaa90a34947eb51aa3d9b7c7c467f6f040cb44af2e4e256308de9032d15e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com05.jpg",
+    "dest": "gfx-orig/arc1/sm_com05.jpg",
+    "sha256": "0be056df039e4153ebb68024f94edaca8987262d9f7d08ea61752ff9cbd86312"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com06.jpg",
+    "dest": "gfx-orig/arc1/sm_com06.jpg",
+    "sha256": "3f272614754573c68ce611c133a3efcd8cae8041fde3309ba2e1550ec30e0e5e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com07.jpg",
+    "dest": "gfx-orig/arc1/sm_com07.jpg",
+    "sha256": "aa26deae5555f4c1b04654e29509d975016434d174e1841d7c09efeaee367155"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com08.jpg",
+    "dest": "gfx-orig/arc1/sm_com08.jpg",
+    "sha256": "b1790a47ceff342f3ed0dc374e63e87c93068d8f4513af3995cf64f34b6cc728"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com09.jpg",
+    "dest": "gfx-orig/arc1/sm_com09.jpg",
+    "sha256": "3604833e61c213b5b4ff445accbf55b34e2691ed92a65312b119e070827cee22"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com10.jpg",
+    "dest": "gfx-orig/arc1/sm_com10.jpg",
+    "sha256": "82593a6d8c0c8eb62f0ed51c8d55bcc42d7256a0eabe8ce9b2b4341f9c4b6478"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com11.jpg",
+    "dest": "gfx-orig/arc1/sm_com11.jpg",
+    "sha256": "814ce0867d31323ee68e1125886995307ddf8ee048dba724e4c8d3d252841651"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com12.jpg",
+    "dest": "gfx-orig/arc1/sm_com12.jpg",
+    "sha256": "354849aa38857cf25af4d9daf58598fd2c648697cd550f58fee7fc9aa7809694"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com13.jpg",
+    "dest": "gfx-orig/arc1/sm_com13.jpg",
+    "sha256": "83d17fc20d74cbb2e6b6b5fd276b71b66be9d0b9e6d404dc62e7971af33bb3b0"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com14.jpg",
+    "dest": "gfx-orig/arc1/sm_com14.jpg",
+    "sha256": "843929e7f446b69977ea870cf232ec5cee54ed8842372fb923f598710aa0e352"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com15.jpg",
+    "dest": "gfx-orig/arc1/sm_com15.jpg",
+    "sha256": "d3ba284fa45b368a6b1e8bb831b0153bae7018bc31c405486563adfcc4cb9705"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com16.jpg",
+    "dest": "gfx-orig/arc1/sm_com16.jpg",
+    "sha256": "f9433dd9e2de88efe03d7b51ff79e63dc796a257f0fb4b8cfc2693ceef409c95"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com17.jpg",
+    "dest": "gfx-orig/arc1/sm_com17.jpg",
+    "sha256": "df3d02c3f3cd531e783ae436bcea326e85cd7bb1a8f3292be8aa99f641e02127"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com18.jpg",
+    "dest": "gfx-orig/arc1/sm_com18.jpg",
+    "sha256": "b00fefa9bbc6a38ba634a099ea5eaf3444e32006a54475e36fd7f1cf8d62688a"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com19.jpg",
+    "dest": "gfx-orig/arc1/sm_com19.jpg",
+    "sha256": "ad8d4973a73ed04170c9682d7210fde72b7b98bf35e2269b0abce9db196b9b73"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sm_com20.jpg",
+    "dest": "gfx-orig/arc1/sm_com20.jpg",
+    "sha256": "d4ba325aab2dc9de29515ac119d77aac6ce2449c69e2d99d359a7cd7d508ac47"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys01_1.jpg",
+    "dest": "gfx-orig/arc1/sys01_1.jpg",
+    "sha256": "884771669eb0abc1a1f98a85852f8135d43ef6d9a5b9ad4bb166dcc359abd1a3"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys01_2.jpg",
+    "dest": "gfx-orig/arc1/sys01_2.jpg",
+    "sha256": "9fd5d5817a72cc60cf17b5dffd885f3a0a30183c89aafeff4f733b8f85df8d50"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys02_1.jpg",
+    "dest": "gfx-orig/arc1/sys02_1.jpg",
+    "sha256": "6612aebfbdd1b3d2f38d935e02246e2a0144506ad9f7e6b47c24e6b164aeaca5"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys02_2.jpg",
+    "dest": "gfx-orig/arc1/sys02_2.jpg",
+    "sha256": "75d7b6b482b06b60e5d93d45543916af50c88ee72a79e2598b42ac06ff4509e4"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys03_1.jpg",
+    "dest": "gfx-orig/arc1/sys03_1.jpg",
+    "sha256": "1d9dd5984070823941fc18f857e82eb2d331a611d063c5ef3cf73cbc2fb23875"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys03_2.jpg",
+    "dest": "gfx-orig/arc1/sys03_2.jpg",
+    "sha256": "ced1c6e9261fabe75afbddadb07106f05d759837182c287e3593e8e0de8a4636"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys04_1.jpg",
+    "dest": "gfx-orig/arc1/sys04_1.jpg",
+    "sha256": "bc4f6c32fb1cdf8a639f1277df5226c95a0a48cb4fabe1f1255afce806df846f"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys04_2.jpg",
+    "dest": "gfx-orig/arc1/sys04_2.jpg",
+    "sha256": "d97a5a324262ee08627b8c1bec377de8355121057f9c1923b5f7737b88066c98"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys05_1.jpg",
+    "dest": "gfx-orig/arc1/sys05_1.jpg",
+    "sha256": "ab50b1721676ff403836fa20d522375bffe2cdaf3535c570ade1dcf1bdb34149"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys05_2.jpg",
+    "dest": "gfx-orig/arc1/sys05_2.jpg",
+    "sha256": "fd74a0fa1f2bd81fde98fa593919b8bbcf258be2908e2786f2df6b0c17f75b9f"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys06_1.jpg",
+    "dest": "gfx-orig/arc1/sys06_1.jpg",
+    "sha256": "6c63becc3cccac34ad9ac9a0724b67bf88e160543b7aa45825f0ff21ff4280a6"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys06_2.jpg",
+    "dest": "gfx-orig/arc1/sys06_2.jpg",
+    "sha256": "ff6a03e21a85b34eeb01652e1744cf6217b89b52022181a1f2df20f4a9ccf0f6"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys07_1.jpg",
+    "dest": "gfx-orig/arc1/sys07_1.jpg",
+    "sha256": "8f7ff831a0d454c53f9503f9dce8ea7be86076239fa9faaf021879194800f34c"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys07_2.jpg",
+    "dest": "gfx-orig/arc1/sys07_2.jpg",
+    "sha256": "dd09c44d922b80b086ea48aadde4898b6936de9e691e1d317f7d72d996ca8292"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys08_1.jpg",
+    "dest": "gfx-orig/arc1/sys08_1.jpg",
+    "sha256": "30cb850d6e484f5aa6eaea689d4885268b47fe843539c3f1d18d1438e0d09e08"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys08_2.jpg",
+    "dest": "gfx-orig/arc1/sys08_2.jpg",
+    "sha256": "d3e5e6a267531e62101a457c6f7b9862b86c083cc5260c3d7eb14c73908eb7df"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys09_1.jpg",
+    "dest": "gfx-orig/arc1/sys09_1.jpg",
+    "sha256": "9e10906b4e48186006a80da3f2bfc540e9977dd15fc47076d48f6f7ee5299780"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys09_2.jpg",
+    "dest": "gfx-orig/arc1/sys09_2.jpg",
+    "sha256": "cffd823d68359aefe014617ee7dc9cd10da31b1f15ff9965c24e866dc2cd22cc"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys10_1.jpg",
+    "dest": "gfx-orig/arc1/sys10_1.jpg",
+    "sha256": "197471ba4fb72ee8b7b166cd01a4c0b31df231b9b21416d1023a76453a836eab"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys10_2.jpg",
+    "dest": "gfx-orig/arc1/sys10_2.jpg",
+    "sha256": "f8a7cbca9aa51b94570f59fe50a8a78e18d4806d62c99d21076f44da75adb196"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys11_1.jpg",
+    "dest": "gfx-orig/arc1/sys11_1.jpg",
+    "sha256": "f35699e7d7b32714775c9222a884fcf51997fca333bc4639861b07d9dc56ffdb"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys11_2.jpg",
+    "dest": "gfx-orig/arc1/sys11_2.jpg",
+    "sha256": "2c9d6928bc02aec994f24be62a423eed7d797c22230d566d9af5e32fc042b637"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys12_1.jpg",
+    "dest": "gfx-orig/arc1/sys12_1.jpg",
+    "sha256": "84849d3f97f176542a93086c504c62e011f0a8c7a541e07d2291ba16e9411ed9"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys12_2.jpg",
+    "dest": "gfx-orig/arc1/sys12_2.jpg",
+    "sha256": "8a404efa41697198e055d3f0f572b14915a9a6d89eee0e77f72e136afdee4e3f"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys13_1.jpg",
+    "dest": "gfx-orig/arc1/sys13_1.jpg",
+    "sha256": "c59f4c5c8ccb03e4b9c7f7aa26dae50b063e057d2f9566e99509a23118101c8b"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys13_2.jpg",
+    "dest": "gfx-orig/arc1/sys13_2.jpg",
+    "sha256": "cb340a14ebef763d152c0520456723c5ee0d525fcae4561af91119bf43db9735"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys14_1.jpg",
+    "dest": "gfx-orig/arc1/sys14_1.jpg",
+    "sha256": "951a673c6cf218556c12607eeae04273f461b59aabafe7d3e3eec9e3c58622c5"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys14_2.jpg",
+    "dest": "gfx-orig/arc1/sys14_2.jpg",
+    "sha256": "68020a5a1c5d9ac7f1e7ff41bfda69c3c73f67b929dcbee8336df5a1c47a9594"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys15_1.jpg",
+    "dest": "gfx-orig/arc1/sys15_1.jpg",
+    "sha256": "c1741be270b9e980be7419b2842619fd6c27e1c24c6963b4be5a3d7af242cbe2"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys15_2.jpg",
+    "dest": "gfx-orig/arc1/sys15_2.jpg",
+    "sha256": "a32b15e5fbacb4989c4ecf570a6115574e3f1bda6fb28d02de22d784aebc0a1e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys16_1.jpg",
+    "dest": "gfx-orig/arc1/sys16_1.jpg",
+    "sha256": "9a6a9b5f4d9404a1db39a121753fe4abb8f23589b9bab82df3207f59e4b6a3df"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys17_1.jpg",
+    "dest": "gfx-orig/arc1/sys17_1.jpg",
+    "sha256": "585242a38534a35006bb7ca98081e4230650b8aaa9d7aab62aee7c8aaaff58bb"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "sys18_1.jpg",
+    "dest": "gfx-orig/arc1/sys18_1.jpg",
+    "sha256": "83f4755925899956adbc3dae7f4827030de1b16ab3e3c73a50b3ef9396a012bd"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "system_end_confirm.jpg",
+    "dest": "gfx-orig/arc1/system_end_confirm.jpg",
+    "sha256": "09d0852085427f1a1e8a022c458ebbb5e975eb8945fc35dcafbefa1565f9d345"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "system_load_confirm.jpg",
+    "dest": "gfx-orig/arc1/system_load_confirm.jpg",
+    "sha256": "dd7ee841c02ae2a166bb3bff1c3d5dd5f6aab39b1104270cb006222d22bc6133"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "system_save_confirm.jpg",
+    "dest": "gfx-orig/arc1/system_save_confirm.jpg",
+    "sha256": "c10f6d8f631774a25c25d18a093c71242bce76a4f0d43d2ccb3ec0626d858b94"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "system_title_confirm.jpg",
+    "dest": "gfx-orig/arc1/system_title_confirm.jpg",
+    "sha256": "cffbb1b9a3397ae596db5ac7332bd66456c89c01aa0a0fdf11490b4227122435"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_00.jpg",
+    "dest": "gfx-orig/arc1/time_00.jpg",
+    "sha256": "4ee5b5900ae15f180685b50e76556a46fca1a784c127549addf114da9027e0c4"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_01.jpg",
+    "dest": "gfx-orig/arc1/time_01.jpg",
+    "sha256": "3873cf2959032698e15eea48eb0d522ab9685cdca47fad876ac3fc943fa9d87e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_02.jpg",
+    "dest": "gfx-orig/arc1/time_02.jpg",
+    "sha256": "ed971c80ed5a910eac34fd90af3555abacebd2f9da8490495b6d71609ec64246"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_03.jpg",
+    "dest": "gfx-orig/arc1/time_03.jpg",
+    "sha256": "012d9dd00436a42bfc0d3e071637f683951a1c2d24baab65a10bd21e2e8272e1"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_04.jpg",
+    "dest": "gfx-orig/arc1/time_04.jpg",
+    "sha256": "fceb032bf61381e624b1d743cfdf6d04636ccbdfa880b87f945400eff26b8796"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_05.jpg",
+    "dest": "gfx-orig/arc1/time_05.jpg",
+    "sha256": "35cb1160439332c008de16722c1d74e4afeca67ec73a57f80169034ee0a606d6"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_06.jpg",
+    "dest": "gfx-orig/arc1/time_06.jpg",
+    "sha256": "0742c03e10beec2d378fd535789e9360917e969f6c281c3cdddc2a60c9865767"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_07.jpg",
+    "dest": "gfx-orig/arc1/time_07.jpg",
+    "sha256": "88d2e5b9bfa5b91a917adbfcbd65ad0a331b4cb8d8ac277b86cf1de0704a77d1"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_08.jpg",
+    "dest": "gfx-orig/arc1/time_08.jpg",
+    "sha256": "a4aa34489f38121332aa0d02546e3be64d7d772fdf3fdd52dd0d2c34d0b06025"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_09.jpg",
+    "dest": "gfx-orig/arc1/time_09.jpg",
+    "sha256": "1c2cc275b395d85a153cc2b691c0af94d1706ccc05fbd2601e61822e3bb06885"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_10.jpg",
+    "dest": "gfx-orig/arc1/time_10.jpg",
+    "sha256": "a1e9a1165dceb8dd1675f28b50c6da4b889b4f1150ca8677542889937d0e4349"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_11.jpg",
+    "dest": "gfx-orig/arc1/time_11.jpg",
+    "sha256": "23897eebb3d4d0823c09b9eb31470183d74aeed5a98eba38859aa845435e5818"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_12.jpg",
+    "dest": "gfx-orig/arc1/time_12.jpg",
+    "sha256": "40f1a28fe853aaf245d3ac2ed4b66dfd414afb2e0563fc8ca631d9f448acfee5"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_13.jpg",
+    "dest": "gfx-orig/arc1/time_13.jpg",
+    "sha256": "83ebd67c0391c82d517e904e67dd8e8aea5e9e6b2110d5bb61a259eeb6a204f6"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_14.jpg",
+    "dest": "gfx-orig/arc1/time_14.jpg",
+    "sha256": "e7f19dddf9b18e995d39e0281816f6b1ca3df5ed33fcc6ee8cf79d2ad6765233"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_15.jpg",
+    "dest": "gfx-orig/arc1/time_15.jpg",
+    "sha256": "bf8e1565e63442be612fdcbf8e0aeffdc8ee4006ae583ef8ebd188cb89fe0427"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_16.jpg",
+    "dest": "gfx-orig/arc1/time_16.jpg",
+    "sha256": "5d38113d3301992e13a1e01e4d8905873da1687ddfc7f5471935410f4c9c2eee"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_17.jpg",
+    "dest": "gfx-orig/arc1/time_17.jpg",
+    "sha256": "fec4cb1efe01a2891f9b95ea221e456229e248e2bfd62e8fa93531ddfd715757"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_18.jpg",
+    "dest": "gfx-orig/arc1/time_18.jpg",
+    "sha256": "e8eebf6f7567c88506ae3d02b9944da81d2e87f011181c159e95b248c69c5f2e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_19.jpg",
+    "dest": "gfx-orig/arc1/time_19.jpg",
+    "sha256": "b79ee590f7d7b023882dfffe54da8aa57b29a54c51fb69ebe0337f3f29bc77c6"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_20.jpg",
+    "dest": "gfx-orig/arc1/time_20.jpg",
+    "sha256": "a2d4dc793665d309c9735fce54b728e0c7d02605b237ac2bfa41a490729deaf6"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_21.jpg",
+    "dest": "gfx-orig/arc1/time_21.jpg",
+    "sha256": "8fb39e1fcdfa2b6b86268bb3ab2c3f2dd270c8193526e9b2461cdfb622b20a67"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_22.jpg",
+    "dest": "gfx-orig/arc1/time_22.jpg",
+    "sha256": "d245fb2d3b94120bb77e2a009f07a09a1aa6c6f07b6c93e38f132f87e6fb6499"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "time_23.jpg",
+    "dest": "gfx-orig/arc1/time_23.jpg",
+    "sha256": "d15990450cef27620f4e444b4542d2854c7a85764a73dae3c650536a0208815a"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "title_1_1.jpg",
+    "dest": "gfx-orig/arc1/title_1_1.jpg",
+    "sha256": "e66eb83bfe4646c423d6652038529e760c933a7cdb5e1a77364c7de4d7eec14a"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "title_1_2.jpg",
+    "dest": "gfx-orig/arc1/title_1_2.jpg",
+    "sha256": "9b09523aeaaf05364aa5594e634e598a0358c2ae8845919c1a0ce1d1d5d70ec3"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "title_2_1.jpg",
+    "dest": "gfx-orig/arc1/title_2_1.jpg",
+    "sha256": "699355336487fd416954b702b792bebaa96ad60b36fb1c532381cbef930df1ae"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "title_2_2.jpg",
+    "dest": "gfx-orig/arc1/title_2_2.jpg",
+    "sha256": "a600144b5cf516ece5f6d54d42910eac6ee8e6c3815854deb96d9064fed84546"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "title_3_1.jpg",
+    "dest": "gfx-orig/arc1/title_3_1.jpg",
+    "sha256": "32f84a19ddbc1255c6f1a7921a4ebc374b674fc3e4f70540cc6e4225cbc51a1f"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "title_3_2.jpg",
+    "dest": "gfx-orig/arc1/title_3_2.jpg",
+    "sha256": "3d7d1a0dcb780c7a67cf914eb1ab0608f37c4c45f8b9a9ae0b8a1b8cc5b2e9f5"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "title_4_1.jpg",
+    "dest": "gfx-orig/arc1/title_4_1.jpg",
+    "sha256": "da66d98055f3ddf591598924c5e8399fe20ab365d0edb0868ce87a0e3c8f89fa"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "title_4_2.jpg",
+    "dest": "gfx-orig/arc1/title_4_2.jpg",
+    "sha256": "abf9d5b872bbf6c3ed117fc9cafbf8700d6e041e233676e0d5cb2e47d1b2bf76"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "title_load.jpg",
+    "dest": "gfx-orig/arc1/title_load.jpg",
+    "sha256": "cad4ebd294e307d2cec579710a2dcce56651462967d5d98dac738ea63c4361f3"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "title_omake1.jpg",
+    "dest": "gfx-orig/arc1/title_omake1.jpg",
+    "sha256": "cfa4270ed49089875840062d4f49a3c00c628b9397425a4a07f6f88b4512fd4d"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "title_omake2.jpg",
+    "dest": "gfx-orig/arc1/title_omake2.jpg",
+    "sha256": "89b9e8b2dde3fa80084fc49a3405d9b2b5214584e68598a613f84c618cee7f3d"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "window.jpg",
+    "dest": "gfx-orig/arc1/window.jpg",
+    "sha256": "8cf8f0a9f0927fe347b1f5f555ff560b602372c0ea5c6f0cd66f10c3e498e1ad"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "window2.jpg",
+    "dest": "gfx-orig/arc1/window2.jpg",
+    "sha256": "81e254d1e67a25333c355e78330009c3ff48c2f76172f17be0a0b53979c19b6f"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "window_0.jpg",
+    "dest": "gfx-orig/arc1/window_0.jpg",
+    "sha256": "17face6c767c7cb9e198a46e2460f3d4661b4cf2c4fdb70628cfc98ea71e1a36"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "window_1.jpg",
+    "dest": "gfx-orig/arc1/window_1.jpg",
+    "sha256": "673a0f53bc3c853c44a84634ba73a5ef332a992d730c370e5111117e07471e0e"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "window_2.jpg",
+    "dest": "gfx-orig/arc1/window_2.jpg",
+    "sha256": "8d9a300f1d141501a56b2b1c155cd1d2827f937552ec4705aa4e9795bcbcc83d"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "window_3.jpg",
+    "dest": "gfx-orig/arc1/window_3.jpg",
+    "sha256": "3313b0ac922b9bd743e6c429cae26607dcadc7cd742fe15fa82d9b9a8c46a186"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "window_3_1.jpg",
+    "dest": "gfx-orig/arc1/window_3_1.jpg",
+    "sha256": "250ccf3e595bb09ebbc327dc062ac7076d60992ace9db7773b66ea54ee557253"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "window_3_2.jpg",
+    "dest": "gfx-orig/arc1/window_3_2.jpg",
+    "sha256": "60583c134ae0d644a96ad24545813856fab6953f52612b09447e05cd40e8ab77"
+   },
+   {
+    "archive": "arc1.nsa",
+    "entry": "window_3_3.jpg",
+    "dest": "gfx-orig/arc1/window_3_3.jpg",
+    "sha256": "0c2575a83207d647dfd9d669eb904ca426297215ba04b5bcabac81949a01af1e"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_00000.jpg",
+    "dest": "gfx-orig/arc8/hyo_00000.jpg",
+    "sha256": "03701592febc2f6e79a282f1e54e3631ec7fd5e4eacb8b4be1f937d945e832d9"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_cap01.jpg",
+    "dest": "gfx-orig/arc8/hyo_cap01.jpg",
+    "sha256": "285823c1ac1324dda6fa415e277cd8fdc8cc7fe81bac57882bd7c526484e540d"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_car01.jpg",
+    "dest": "gfx-orig/arc8/hyo_car01.jpg",
+    "sha256": "284a82f0b80da900ff2f72501794969a3aff38b02f8ddb8696a8159d86bc66bc"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_car03.jpg",
+    "dest": "gfx-orig/arc8/hyo_car03.jpg",
+    "sha256": "b1888ff501681ce11564543842002a88bb20f9c6957c068f4cc6abeeea1c3131"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_car05.jpg",
+    "dest": "gfx-orig/arc8/hyo_car05.jpg",
+    "sha256": "a5f10d463514c3ab7b4b84bed1e8d2f2533a2bc35e8c8857967247ebf3c99379"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_car07.jpg",
+    "dest": "gfx-orig/arc8/hyo_car07.jpg",
+    "sha256": "9cce3d30de9afb9709ed96830d31de6162c990e9004e66e90d2e6a36d6b66be7"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_car10.jpg",
+    "dest": "gfx-orig/arc8/hyo_car10.jpg",
+    "sha256": "53e63ee60d9603673be1d1f46ad935dfd8de9487a9f1d41b8b3d6a85aaa97408"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_chi01.jpg",
+    "dest": "gfx-orig/arc8/hyo_chi01.jpg",
+    "sha256": "55727c0f0cb973f8a15c88be9952e848314102727c62bc8839dc0b62d13b7f9b"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_chi02.jpg",
+    "dest": "gfx-orig/arc8/hyo_chi02.jpg",
+    "sha256": "b8db911c41aa841af0c2baaeaf376423985f9206e00765abdf6a8da03dcf913f"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_chi03.jpg",
+    "dest": "gfx-orig/arc8/hyo_chi03.jpg",
+    "sha256": "a1a3123ba8da81b535a9b37008d1402c83bc116c83af0a0980390226333609cb"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_chi04.jpg",
+    "dest": "gfx-orig/arc8/hyo_chi04.jpg",
+    "sha256": "2021f49f7228419cc8eb645a8e6f82af8545c9190dfbf33d20681f9d468ba963"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_chi06.jpg",
+    "dest": "gfx-orig/arc8/hyo_chi06.jpg",
+    "sha256": "ac50c1141cd46d8619b050fa95baa43df4eb0a74f8cc8e2f82a034b84a52df44"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_chi10.jpg",
+    "dest": "gfx-orig/arc8/hyo_chi10.jpg",
+    "sha256": "fb59614ca9a9af47e2c303496252bc621212e3c84e118e921c13bfbfce809bb4"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_chi11.jpg",
+    "dest": "gfx-orig/arc8/hyo_chi11.jpg",
+    "sha256": "d5edc2a8dfc562b90f9a77acb83c70153d530f966560a1c7b1786e2a30ae2dca"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_kas01.jpg",
+    "dest": "gfx-orig/arc8/hyo_kas01.jpg",
+    "sha256": "b5d446abe968474ea7eff60ca7e104d1615491d4a4d57ae212e72075ae612f67"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_kas03.jpg",
+    "dest": "gfx-orig/arc8/hyo_kas03.jpg",
+    "sha256": "1e854032b9107e431dabc0bdc7b55591639989fd74d79bebd6789389f4846153"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_kas04.jpg",
+    "dest": "gfx-orig/arc8/hyo_kas04.jpg",
+    "sha256": "af9bae175f4181012d32be4daba467b0f7ecda0840998b9f0f2c1d2cd8789b70"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_kas06.jpg",
+    "dest": "gfx-orig/arc8/hyo_kas06.jpg",
+    "sha256": "f812d27f4143bf3dcbf6991e814c62af9b7424ae929d238847a8c4024fd1c30e"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_kas08.jpg",
+    "dest": "gfx-orig/arc8/hyo_kas08.jpg",
+    "sha256": "2757d13f753e88ee12fa6e7b7ee93c54baeb78e75d59d72a279c2aa64b67a7be"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_kas10.jpg",
+    "dest": "gfx-orig/arc8/hyo_kas10.jpg",
+    "sha256": "a1e8bb3ed5dfd34eadd70b33b4423207fef52cd0a74b955200e5a4ff71bf6f05"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_kas11.jpg",
+    "dest": "gfx-orig/arc8/hyo_kas11.jpg",
+    "sha256": "232350db6ecc6fbff72e4c40c1a329c7c0a159db964e4492083b5b0f9a39430f"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_kas16.jpg",
+    "dest": "gfx-orig/arc8/hyo_kas16.jpg",
+    "sha256": "79a8b94eb4d90b42b3ff6bb6c40aa704719e4e2d654c244aecd5a635ab6e0df5"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_kas20.jpg",
+    "dest": "gfx-orig/arc8/hyo_kas20.jpg",
+    "sha256": "810bb12c0c01481c2601c92219baa0bdd46522219e996371329cba84657ac77a"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mas01.jpg",
+    "dest": "gfx-orig/arc8/hyo_mas01.jpg",
+    "sha256": "c5f55bf313ab59d83918a6770478d5a49bd8a5e5f12e5cc5ff02f99f827e2fda"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mas03.jpg",
+    "dest": "gfx-orig/arc8/hyo_mas03.jpg",
+    "sha256": "e7282b3df13fef03ed662d92b9194b7f326aa60712b27bcff24fecd765155292"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mas05.jpg",
+    "dest": "gfx-orig/arc8/hyo_mas05.jpg",
+    "sha256": "1aa501a9802f0ece598a430a4416a3467a50d95cd81b5f6ab403690d64c683ca"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mas08.jpg",
+    "dest": "gfx-orig/arc8/hyo_mas08.jpg",
+    "sha256": "3c78b844d1cc4f0a1ffc8b1953d6f79f8a6508afb8395c11081c194b35094ecb"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mas11.jpg",
+    "dest": "gfx-orig/arc8/hyo_mas11.jpg",
+    "sha256": "0d3bf9c84db797e147e5eb8983c35cf281f77baac1fee283d763ae703d09ba0f"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mas20.jpg",
+    "dest": "gfx-orig/arc8/hyo_mas20.jpg",
+    "sha256": "58e68b1fae69cf7c21677ab27ab910c1154749cd52aa7d11d21e2fb2e2b81564"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mik01.jpg",
+    "dest": "gfx-orig/arc8/hyo_mik01.jpg",
+    "sha256": "51caeaa39ac072f85a0f82850cce8a5b6eda1e2118d563572b59feba2ffef45d"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mik02.jpg",
+    "dest": "gfx-orig/arc8/hyo_mik02.jpg",
+    "sha256": "629fbf11f4526346c32d81f16440b5440dcbe5fa969f9f06231e4051e6359160"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mik03.jpg",
+    "dest": "gfx-orig/arc8/hyo_mik03.jpg",
+    "sha256": "3c3338b939d8cf66c2bcb50dc101cb49d75879003b045022546eb7373c5b2b6b"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mik04.jpg",
+    "dest": "gfx-orig/arc8/hyo_mik04.jpg",
+    "sha256": "d4f570cbe54f06bee1b2baad8ddb4206cbfa5d94429a849f786cdee4084e44c9"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mik05.jpg",
+    "dest": "gfx-orig/arc8/hyo_mik05.jpg",
+    "sha256": "fb5e36c95985cf5d789677d5b235313e4877b605304256feb3d60cf6d5429a95"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mik06.jpg",
+    "dest": "gfx-orig/arc8/hyo_mik06.jpg",
+    "sha256": "9f9de7fc0bc258ff4a63567aae394e4f6ed708c1468ce6e895089cc123269a4e"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mik08.jpg",
+    "dest": "gfx-orig/arc8/hyo_mik08.jpg",
+    "sha256": "31987b36ca536d651b79445d30d2c21247225cf688bbc8153efafc78f3590430"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mik10.jpg",
+    "dest": "gfx-orig/arc8/hyo_mik10.jpg",
+    "sha256": "470db78e20fa32ad15d3152dda6b1f20ac0dabf3fcdd59960c425d9ad1774708"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mik11.jpg",
+    "dest": "gfx-orig/arc8/hyo_mik11.jpg",
+    "sha256": "7d2e7b0873c1078ed09e04d94bb4c928d50d5e769af8a32f5549b1d0fc727c3c"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mik14.jpg",
+    "dest": "gfx-orig/arc8/hyo_mik14.jpg",
+    "sha256": "465520b987d74d26376c528b1a069ae34238e9fd5f1d1234143c315690d290fa"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mik20.jpg",
+    "dest": "gfx-orig/arc8/hyo_mik20.jpg",
+    "sha256": "7e2811636a0f2ffbd40d8cbe9bfd931764adbda51be4e11e154d962eab51c735"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mil01.jpg",
+    "dest": "gfx-orig/arc8/hyo_mil01.jpg",
+    "sha256": "4b5adfcff3f04a61f487b7e20b83286d60949e1f5729ad8ca3b42a0bfc2b6ef1"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mil03.jpg",
+    "dest": "gfx-orig/arc8/hyo_mil03.jpg",
+    "sha256": "1133db45ce4672c10eea7d1044530c35b0fbeb06fee83094871aa28e2253c794"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mil05.jpg",
+    "dest": "gfx-orig/arc8/hyo_mil05.jpg",
+    "sha256": "63bd68e3536c6565a5bc0429059de43df535c43c4674863accf14a12ac97a871"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mil06.jpg",
+    "dest": "gfx-orig/arc8/hyo_mil06.jpg",
+    "sha256": "8b0d1d2dae51be7ad21054a5aacec6cda107866bb86bc46c0b880466479887e4"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mil08.jpg",
+    "dest": "gfx-orig/arc8/hyo_mil08.jpg",
+    "sha256": "c7a5e8097328546c6d11022d1f6400c5a0777e3dd7bb1e3e6ec43293a3aa22c9"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mil10.jpg",
+    "dest": "gfx-orig/arc8/hyo_mil10.jpg",
+    "sha256": "66a73d51c7ead3f32a467ee764815bee180d2d07cf439c3e695be895053e82d4"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mil11.jpg",
+    "dest": "gfx-orig/arc8/hyo_mil11.jpg",
+    "sha256": "ede9288ce0ece6d98542ab4eaf0215237c65ca6483316a758c48f75c09309d15"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mil14.jpg",
+    "dest": "gfx-orig/arc8/hyo_mil14.jpg",
+    "sha256": "7a999b0b186b10ff1864622e8b3ca58fb218d982b16614b98ac66a603ba98323"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_mil20.jpg",
+    "dest": "gfx-orig/arc8/hyo_mil20.jpg",
+    "sha256": "0d65c65299a08b7eb63b0f7d130dcc6f4ffb1419af31ac38f8aed2a78f2d8c86"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat01.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat01.jpg",
+    "sha256": "393211c182b0eb93949c4cd922b73cc37733ea206db75534ee8eddf5aba6a267"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat03.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat03.jpg",
+    "sha256": "cee45070227c699b3859e886bd73500e3b364b28d7fb9724d688452d3163ccbd"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat04.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat04.jpg",
+    "sha256": "7898adecc244f2924666a26e84e58a91f8158b17467ea95c803457f2dd64a12d"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat06.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat06.jpg",
+    "sha256": "6a22f65b6f2d0678e490b6b45c1c77e86ccb5052628cce49a856f6a2f421574e"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat07.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat07.jpg",
+    "sha256": "7bc0183b5917249d6f2f2145e49cbe2f8b698a51c60cfb927c45b25f80b8d442"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat08.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat08.jpg",
+    "sha256": "c5f89c5eab48deb236d5d43462834b64164eade35c64f80304a9a93219aee521"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat09.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat09.jpg",
+    "sha256": "5da389f455b114ae01a21def5906f425b05ae7042c13b85714192c5d0d95e7b3"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat10.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat10.jpg",
+    "sha256": "04e863a14729150cf7113571ff65d9183078288f764f7ea90253067b89005297"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat11.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat11.jpg",
+    "sha256": "ae4c1b265c92d854cb7df33c6088b6d573ddd63855fcbac34cd84b365087283b"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat17.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat17.jpg",
+    "sha256": "86d981b6350c05ec67ba3a4c3aa3d7e3cfd69d3600d506eccab1f016ccbe6bcb"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat19.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat19.jpg",
+    "sha256": "16f31d8c60043272d648c80d26f639f6bb527aedebb06653a9bb3f593240033d"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_nat20.jpg",
+    "dest": "gfx-orig/arc8/hyo_nat20.jpg",
+    "sha256": "568d0eaf2e1fadcf367c2a3b74e48f947bb58e76cec8ec015f69ce53a8a6d086"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_oya01.jpg",
+    "dest": "gfx-orig/arc8/hyo_oya01.jpg",
+    "sha256": "4c54711e90357a8dec3ffcb3eabdb14a05398df9cefb22fde42053b5619337a9"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_oya03.jpg",
+    "dest": "gfx-orig/arc8/hyo_oya03.jpg",
+    "sha256": "ee6a473016fef8c673a0f7a53223fef577e56b0fe29c419c2db7718ee24c9275"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_sat01.jpg",
+    "dest": "gfx-orig/arc8/hyo_sat01.jpg",
+    "sha256": "b8ed6618eed90aa333253e744fac5c65dc1282b76a9880467407dff93cfc0d1a"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_sat03.jpg",
+    "dest": "gfx-orig/arc8/hyo_sat03.jpg",
+    "sha256": "b33b5669f034a3e5ae21f7985cb44a7daa0c6fb89661c1c98777b2d7e1cf5a67"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_sat05.jpg",
+    "dest": "gfx-orig/arc8/hyo_sat05.jpg",
+    "sha256": "190b959f87adee227ef1b8082339f1892c185051dd838ee64630fc75ffed5807"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_sat06.jpg",
+    "dest": "gfx-orig/arc8/hyo_sat06.jpg",
+    "sha256": "8179d2bc0536f0dcb7121a7353867e347231826b6964119f63a73d599735521b"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_sat08.jpg",
+    "dest": "gfx-orig/arc8/hyo_sat08.jpg",
+    "sha256": "f9d63df0f0fb3c708243b8426c807ab2b2ae7dc62e6251ff1da19272103ccdff"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_sat10.jpg",
+    "dest": "gfx-orig/arc8/hyo_sat10.jpg",
+    "sha256": "93d33323fe05c557392aa6a7c8e78f39d2a1cb18d2e735a752a8e9aadb09e446"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_sat11.jpg",
+    "dest": "gfx-orig/arc8/hyo_sat11.jpg",
+    "sha256": "40d71c940755a7167c6366b222658e90e2125c1153a4cf22152c50559e2eaf07"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_sat14.jpg",
+    "dest": "gfx-orig/arc8/hyo_sat14.jpg",
+    "sha256": "b98cd898abec448dd256f42f111dd767a627957464131a1b560edcb4f2e10893"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_sat15.jpg",
+    "dest": "gfx-orig/arc8/hyo_sat15.jpg",
+    "sha256": "ee3d10257832027858a9b48dea21b543cbb8f8947e82e187e307ccb2d018dd94"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_sat20.jpg",
+    "dest": "gfx-orig/arc8/hyo_sat20.jpg",
+    "sha256": "c58b5ee91f76b0f99dd2d60e7a74a2274248a0c6b4120d0ed8b6d8f9442bab62"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_yuk01.jpg",
+    "dest": "gfx-orig/arc8/hyo_yuk01.jpg",
+    "sha256": "189be6e14c9c7a268eac027bd24c45cf6955725bb2537010d38f01b9f763f999"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_yuk03.jpg",
+    "dest": "gfx-orig/arc8/hyo_yuk03.jpg",
+    "sha256": "566244de305a233bead6e40e378b096df7de47ccea2a6c9e3d57252e697dc582"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_yuk04.jpg",
+    "dest": "gfx-orig/arc8/hyo_yuk04.jpg",
+    "sha256": "10531753368f1c39d4f12562e99e5e99835ec99b540d2ef51329c313fe9b7980"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_yuk05.jpg",
+    "dest": "gfx-orig/arc8/hyo_yuk05.jpg",
+    "sha256": "8ba532d658e434229bbcd1592f57a240b3a398279bc35725ce651c34a28cd3df"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_yuk06.jpg",
+    "dest": "gfx-orig/arc8/hyo_yuk06.jpg",
+    "sha256": "907fe6c60d65157c8dc1ea6afb4101660248ade2f131dda4bada24f619883ccb"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_yuk08.jpg",
+    "dest": "gfx-orig/arc8/hyo_yuk08.jpg",
+    "sha256": "98ed7afb06f5ba53a55d70e295e4d0342fe235ff70022665e7678c0f8518719f"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_yuk10.jpg",
+    "dest": "gfx-orig/arc8/hyo_yuk10.jpg",
+    "sha256": "0f07477c2addb53947aed31670e5a5bd58fb69abfe4c22c6b7eab0bc52150d1f"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_yuk11.jpg",
+    "dest": "gfx-orig/arc8/hyo_yuk11.jpg",
+    "sha256": "0a496a98ffd0b227e4760b23e1d58eb766958ca3218f97759e9a1bc55b6ec49c"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_yuk13.jpg",
+    "dest": "gfx-orig/arc8/hyo_yuk13.jpg",
+    "sha256": "719f9d78178331d70f74e5d8ba9289ac91fe1eed3009fe272f5b1d25a4e7126e"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_yuk14.jpg",
+    "dest": "gfx-orig/arc8/hyo_yuk14.jpg",
+    "sha256": "f754aeb988790b0cdd0c2e2428904e954eb2d64d6f3d74a299505b3cf1806ceb"
+   },
+   {
+    "archive": "arc8.nsa",
+    "entry": "hyo_yuk20.jpg",
+    "dest": "gfx-orig/arc8/hyo_yuk20.jpg",
+    "sha256": "7a2db9d216d1ed0e4543e9e9fca9f1d8cc376d376536935403a8203dc235bbc6"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "alpha_staff2.jpg",
+    "dest": "gfx-orig/arc9/alpha_staff2.jpg",
+    "sha256": "5bf76069304068f4d6884835b66d661247c07242d253d70e913ac87f2b60a68f"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra01_1.jpg",
+    "dest": "gfx-orig/arc9/congra01_1.jpg",
+    "sha256": "d296ff6c04825a52c995cda12d293a5d4ff50bcae98a16c843dc321cafe0aa85"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra01_2.jpg",
+    "dest": "gfx-orig/arc9/congra01_2.jpg",
+    "sha256": "7405f1e4fe34f82d4c1174223ffaba7f91186624e1c51b7b5d38143786518448"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra02_1.jpg",
+    "dest": "gfx-orig/arc9/congra02_1.jpg",
+    "sha256": "c82873c480eb2b0ce63df4a394d616a813f2feb5e9ce6b25729938d54b553758"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra02_2.jpg",
+    "dest": "gfx-orig/arc9/congra02_2.jpg",
+    "sha256": "35a165fbb0d81c620815eb138e2b67ae1c1a7ca224241850c0fdb687d15c9027"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra03_1.jpg",
+    "dest": "gfx-orig/arc9/congra03_1.jpg",
+    "sha256": "92766d2b5bc24d23d7a9c83ae1decc5b567edff98ded1e1df694aed4439b985c"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra03_2.jpg",
+    "dest": "gfx-orig/arc9/congra03_2.jpg",
+    "sha256": "d76f43db4d9a63645a94a2598455582abb1baaf0142f986b696adb0d51dbd0d6"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra04_1.jpg",
+    "dest": "gfx-orig/arc9/congra04_1.jpg",
+    "sha256": "f95b623013ffab561e77975c1493b0221d3b298af02e68760a8e0573ef968fae"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra04_2.jpg",
+    "dest": "gfx-orig/arc9/congra04_2.jpg",
+    "sha256": "ea1ad76711481024b346592ac73cc097ef1e543ec5dda188f03c85fe84a8cc42"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra05_1.jpg",
+    "dest": "gfx-orig/arc9/congra05_1.jpg",
+    "sha256": "4e4d671e2ef582e4c3de96bdc35701a41f067943960c8c550162348dead5a63e"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra05_2.jpg",
+    "dest": "gfx-orig/arc9/congra05_2.jpg",
+    "sha256": "d494afa729dd63c745566c4dffec6add7945ec195899a3078428d262a5c85218"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra06_1.jpg",
+    "dest": "gfx-orig/arc9/congra06_1.jpg",
+    "sha256": "9a243ef03f9d831590127baa3ee4b76ba15c206ebb9ba4939fc54d9dd3c66869"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "congra06_2.jpg",
+    "dest": "gfx-orig/arc9/congra06_2.jpg",
+    "sha256": "2503f7859a6a587ce6dca37ad0d1a2d7dde3bb5423a8111743fa00a90f5e72b5"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_1_1.jpg",
+    "dest": "gfx-orig/arc9/ed_1_1.jpg",
+    "sha256": "f1e45c3bcc9a5f9becf9e6a190c6b4771c56eff6cdabd6470b787f03c302f2d6"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_1_2.jpg",
+    "dest": "gfx-orig/arc9/ed_1_2.jpg",
+    "sha256": "7c9b7f6c7d483f8329f10639de4962b980cabf93d1e55093c6f20bc71f113808"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_1_3.jpg",
+    "dest": "gfx-orig/arc9/ed_1_3.jpg",
+    "sha256": "23d16475598fb7798d53758b67da22c297a57d35245504287f9c069a0523f78c"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_2_1.jpg",
+    "dest": "gfx-orig/arc9/ed_2_1.jpg",
+    "sha256": "a006a75986951b5256ebba5ca0cd48f24ea7ebd379dac065201fd99c6085c11f"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_2_2.jpg",
+    "dest": "gfx-orig/arc9/ed_2_2.jpg",
+    "sha256": "02f478876e74c0dd20fd075ffbee7597ad17732d758a613836591aaa0fa1f2bd"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_2_3.jpg",
+    "dest": "gfx-orig/arc9/ed_2_3.jpg",
+    "sha256": "421908da3e3ef9ec34a732e796d84acd531dbcabcc697212e6e740f4563781da"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_3_1.jpg",
+    "dest": "gfx-orig/arc9/ed_3_1.jpg",
+    "sha256": "f9cf0ec77a4ce776003f89b31fede5267f11d736e8b898f873b5d5404021eda1"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_3_2.jpg",
+    "dest": "gfx-orig/arc9/ed_3_2.jpg",
+    "sha256": "ef8b3f38cc3f27ff885ca05d90cc38bb34ceaba2f692cf3e3d0c08ee9c71cf42"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_3_3.jpg",
+    "dest": "gfx-orig/arc9/ed_3_3.jpg",
+    "sha256": "f87b92c802077de6460090ecc8efae52328b943031a703d8a95188460e754cf9"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_4_1.jpg",
+    "dest": "gfx-orig/arc9/ed_4_1.jpg",
+    "sha256": "f7b60dd9079eb62a81b1b9ace835069b8b362846a2a37bedef2c2377e05c9556"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_4_2.jpg",
+    "dest": "gfx-orig/arc9/ed_4_2.jpg",
+    "sha256": "68ca1c3090e9b5a79c38d147af38dcf98bd08f36f0560c5b442deafb11d13f56"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_4_3.jpg",
+    "dest": "gfx-orig/arc9/ed_4_3.jpg",
+    "sha256": "3b7d536a2698e1cd77e573469314bdc1ea6f81491a13ab74eb2aafe3d41f6718"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_5_1.jpg",
+    "dest": "gfx-orig/arc9/ed_5_1.jpg",
+    "sha256": "596915f2daf6430e004cb24bdba03b01cae92aee4e0ce03a055ce6ea44c9d3ec"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_5_2.jpg",
+    "dest": "gfx-orig/arc9/ed_5_2.jpg",
+    "sha256": "bb245451a384443cee80dad1da1ab039c39870a3d057d5c8837d503654b49eb7"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_5_3.jpg",
+    "dest": "gfx-orig/arc9/ed_5_3.jpg",
+    "sha256": "b4fee563ea4c3d89fa9589d0a3f91b44da2bc7b78130339c5c8285c59a3a77f7"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_6_1.jpg",
+    "dest": "gfx-orig/arc9/ed_6_1.jpg",
+    "sha256": "a4916660125cbfa2dfabeebcedf33ff4dc4d1f61316999efb26c3478a3f76281"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_6_2.jpg",
+    "dest": "gfx-orig/arc9/ed_6_2.jpg",
+    "sha256": "ee06ea0f688b21412fad7461531ed79a6ab1293b186ef9b3dc918c927be087c6"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_6_3.jpg",
+    "dest": "gfx-orig/arc9/ed_6_3.jpg",
+    "sha256": "aebdb8354807d6c2be08c1bc4341420f5ebad0fbc99ecde672690f6d18d2345d"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_7_1.jpg",
+    "dest": "gfx-orig/arc9/ed_7_1.jpg",
+    "sha256": "06de75bf51c96dfbfcef256b158815036f74a8968f1b76fee82bf623fe05d4b1"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_7_2.jpg",
+    "dest": "gfx-orig/arc9/ed_7_2.jpg",
+    "sha256": "a05ec235fd4bad3e5c6f0d184f9aab53a456205f9aea9d9569169c723f4bbb95"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_7_3.jpg",
+    "dest": "gfx-orig/arc9/ed_7_3.jpg",
+    "sha256": "4527bc27081f2d1df4df1aefb36f864a87be4f13b061215ce94c56078f4d1af0"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_8_1.jpg",
+    "dest": "gfx-orig/arc9/ed_8_1.jpg",
+    "sha256": "5da372c230a34787eb34e015bc2434dbecf12ce76237c05ff5e8c3a477750723"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_8_2.jpg",
+    "dest": "gfx-orig/arc9/ed_8_2.jpg",
+    "sha256": "fbbd3b3033bcea0e853915026f47023a931ddb3dfeb3cd685bc1b24dc77ba1ba"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_8_3.jpg",
+    "dest": "gfx-orig/arc9/ed_8_3.jpg",
+    "sha256": "d741b818533c0c71c46b611943e96516f2d755a49debdfe3776dd37c25d72fc4"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_9_1.jpg",
+    "dest": "gfx-orig/arc9/ed_9_1.jpg",
+    "sha256": "022f6a959f68a4788c348816b861cbc8e24ea2f70adf0d3df17db9e1d3c0d4ba"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_9_2.jpg",
+    "dest": "gfx-orig/arc9/ed_9_2.jpg",
+    "sha256": "77852508e9fe2af1b0255c038f4748365ae4557a79d5dcf24a77fde78b92939a"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_9_3.jpg",
+    "dest": "gfx-orig/arc9/ed_9_3.jpg",
+    "sha256": "8e396412865b7a9b73bd5500c1d4256581ece6cd7057892d37334fe18c1d2a27"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_a_1.jpg",
+    "dest": "gfx-orig/arc9/ed_a_1.jpg",
+    "sha256": "540ee6a7090f5a8d35b5a2af147b043563bd9e5bf2c632a339179b0d72c66dea"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_a_2.jpg",
+    "dest": "gfx-orig/arc9/ed_a_2.jpg",
+    "sha256": "7a88b249825a003e249e9e428621870f7b7be0cced78fd4b2f1f7afdb01e2b36"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_a_3.jpg",
+    "dest": "gfx-orig/arc9/ed_a_3.jpg",
+    "sha256": "e2141cdeff1c6ac1a043bfbd94b8b9ce4ad165e6fe2d7f6203313e74650600cd"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_b_1.jpg",
+    "dest": "gfx-orig/arc9/ed_b_1.jpg",
+    "sha256": "9b4322c7a0c8b0186292bb97f3a5c5a7d943c1f891f89d99bb4d032f699dc273"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_b_2.jpg",
+    "dest": "gfx-orig/arc9/ed_b_2.jpg",
+    "sha256": "f4d6ee1fe912523a286a3ddea47e5b1a1bb48568bba513c827246b2f7e5af9e6"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_b_3.jpg",
+    "dest": "gfx-orig/arc9/ed_b_3.jpg",
+    "sha256": "29adf8ee809509ebcd2143f2b24fe857b1fb39cd97f85479e681bc2de20c0b9e"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_c_1.jpg",
+    "dest": "gfx-orig/arc9/ed_c_1.jpg",
+    "sha256": "340cc5d87d40e4e32a4df9a2e80b0143b5e1f737ac37e54ac0b3d67459598ecf"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_c_2.jpg",
+    "dest": "gfx-orig/arc9/ed_c_2.jpg",
+    "sha256": "45fa6d36474113d9e51a100e77116b24704687d9e6a119b05fe74741e68d2431"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_c_3.jpg",
+    "dest": "gfx-orig/arc9/ed_c_3.jpg",
+    "sha256": "28e2825e9b5ac66952af371e2fd93463c380740c94f813a15cbb43905c816ba5"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_chi1.jpg",
+    "dest": "gfx-orig/arc9/ed_chi1.jpg",
+    "sha256": "0a1804b45168a9e64d36a00efee8dc391c6f7d551994bdeb701f2670006d92f9"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_chi2.jpg",
+    "dest": "gfx-orig/arc9/ed_chi2.jpg",
+    "sha256": "85d069250d570db1d7b4a97126585d6089a41d7335854ee2b9cf8bf43816bf26"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_chi3.jpg",
+    "dest": "gfx-orig/arc9/ed_chi3.jpg",
+    "sha256": "e57ee1c7d212dc40e0ad5c1ac885a0053eed933f3f4a4a516ff143c51fd37f01"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_kas1.jpg",
+    "dest": "gfx-orig/arc9/ed_kas1.jpg",
+    "sha256": "dae08a325d274c082c49cc8c741be71325cf04d438c2af639794d194a07dcb17"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_kas2.jpg",
+    "dest": "gfx-orig/arc9/ed_kas2.jpg",
+    "sha256": "5b8e044987a6c747ab93db618f4b27c5c80b40e22c2ddfa77ae134010274a7b2"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_kas3.jpg",
+    "dest": "gfx-orig/arc9/ed_kas3.jpg",
+    "sha256": "bd42e11b69084c713bf920839b81f5c5ff4d23910b559d0d0e349ccfd046f6df"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_mil1.jpg",
+    "dest": "gfx-orig/arc9/ed_mil1.jpg",
+    "sha256": "eb66b27c05020adca5bf18b803b3abb45c28d8b901c30f4b1a4466a9c7ed3fc9"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_mil2.jpg",
+    "dest": "gfx-orig/arc9/ed_mil2.jpg",
+    "sha256": "e15d30fb174b09311f84e24f2c93eb7ac81da2982f5dfe981dddc1f34149d87d"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_mil3.jpg",
+    "dest": "gfx-orig/arc9/ed_mil3.jpg",
+    "sha256": "d6b31afd86a5c08660bc7bed2ee10a890e974206bb2d860662c3ceb40b25ff83"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_nat1.jpg",
+    "dest": "gfx-orig/arc9/ed_nat1.jpg",
+    "sha256": "9526a179bde1b51bfcb7e667bd38b77f49ee7ac8f26067a1aa6ddbda9c56ad59"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_nat2.jpg",
+    "dest": "gfx-orig/arc9/ed_nat2.jpg",
+    "sha256": "38f221e3642033916f36e698e48bdbf0810510b796fcfdf417f298fefff8c08f"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_nat3.jpg",
+    "dest": "gfx-orig/arc9/ed_nat3.jpg",
+    "sha256": "87dba1b8b57b1e7401c9dd9880fb6e745a455845e2cbeebcb64dbe020f8c5752"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_sat1.jpg",
+    "dest": "gfx-orig/arc9/ed_sat1.jpg",
+    "sha256": "e533c5436d2a4fe27024af1a0740a8c4024bdcff4ae072c647547e0762d66d66"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_sat2.jpg",
+    "dest": "gfx-orig/arc9/ed_sat2.jpg",
+    "sha256": "e3c47792d580a75320bababc7cc62eeffccf0a15b6b49ff6f6f70dc3e87193c7"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_sat3.jpg",
+    "dest": "gfx-orig/arc9/ed_sat3.jpg",
+    "sha256": "e32fa63ab91d80868a1196f900c3384166a5f784a531be2a36f6213e4e3eac5d"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_yuk1.jpg",
+    "dest": "gfx-orig/arc9/ed_yuk1.jpg",
+    "sha256": "ebf513a980fdb1d9742ff1e70d7ac94099dc235e86045135a20e4e6f1450d18c"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_yuk2.jpg",
+    "dest": "gfx-orig/arc9/ed_yuk2.jpg",
+    "sha256": "310a7d25d2b42c5f1e034273c4d912bab974135a7b28e4c9fc93f20c92d6632f"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "ed_yuk3.jpg",
+    "dest": "gfx-orig/arc9/ed_yuk3.jpg",
+    "sha256": "38bd273bad309abc22cd5dba0c87bdbbc2f8b87a920eab953f26144233e779b1"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "mem_huta.jpg",
+    "dest": "gfx-orig/arc9/mem_huta.jpg",
+    "sha256": "64b05de1e5c52d28acd8f0d319fede555ac392afc9659ab658b42a6ddc55b01b"
+   },
+   {
+    "archive": "arc9.nsa",
+    "entry": "staffroll_2.jpg",
+    "dest": "gfx-orig/arc9/staffroll_2.jpg",
+    "sha256": "753c2eb3aece4659189eb7b8bb27a5f78a58660070b7a3a3ce54cce3e269d8d5"
+   }
+  ],
+  "outputs": {
+   "dir": "gfx-work",
+   "expected_count": 144
+  }
+ }
+}

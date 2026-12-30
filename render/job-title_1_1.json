@@ -1,0 +1,13 @@
+{
+ "mode": "title_logo_plate",
+ "source": "gfx-orig/arc1/title_1_1.jpg",
+ "output": "gfx-work/arc1/title_1_1.jpg",
+ "text": "BINARY POT",
+ "box": [
+  8,
+  8,
+  422,
+  244
+ ],
+ "notes": "Dense Japanese logotype replaced with a deliberate localized title plaque; original menu and August mark were already English."
+}

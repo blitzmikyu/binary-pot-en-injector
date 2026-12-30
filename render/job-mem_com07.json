@@ -1,0 +1,71 @@
+{
+ "regions": [
+  {
+   "box": [
+    5,
+    1,
+    455,
+    58
+   ],
+   "text": "",
+   "size": 1,
+   "detect_white": true,
+   "mask_dilate": 3,
+   "pad": 2
+  },
+  {
+   "box": [
+    5,
+    2,
+    455,
+    24
+   ],
+   "inpaint": false,
+   "text": "Chitose",
+   "size": 16,
+   "stroke_w": 1,
+   "text_box": [
+    8,
+    2,
+    452,
+    24
+   ],
+   "align": "left",
+   "margin_x": 2,
+   "fill": "#ffffff",
+   "stroke": "#4d78b8",
+   "shadow_fill": "#102850",
+   "shadow_offset": [
+    2,
+    2
+   ]
+  },
+  {
+   "box": [
+    5,
+    29,
+    455,
+    57
+   ],
+   "inpaint": false,
+   "text": "I'm Inexperienced, But...",
+   "size": 18,
+   "stroke_w": 1,
+   "text_box": [
+    8,
+    29,
+    452,
+    57
+   ],
+   "align": "left",
+   "margin_x": 2,
+   "fill": "#ffffff",
+   "stroke": "#4d78b8",
+   "shadow_fill": "#102850",
+   "shadow_offset": [
+    2,
+    2
+   ]
+  }
+ ]
+}

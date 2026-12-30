@@ -1,0 +1,5 @@
+{
+ "note": "staffroll_2.jpg is rebuilt by typeset_staffroll.py; white credit field is cleared and English credits are redrawn at matching scroll positions",
+ "source": "gfx-orig/arc9/staffroll_2.jpg",
+ "output": "gfx-work/arc9/staffroll_2.jpg"
+}

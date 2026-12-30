@@ -1,0 +1,21 @@
+{
+ "name_plaque": {
+  "width": 198,
+  "clear_width": 390
+ },
+ "regions": [
+  {
+   "box": [
+    0,
+    0,
+    197,
+    64
+   ],
+   "text": "Natsuko",
+   "size": 32,
+   "stroke_w": 3,
+   "dy": -1,
+   "inpaint": false
+  }
+ ]
+}

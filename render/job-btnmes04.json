@@ -1,0 +1,25 @@
+{
+ "regions": [
+  {
+   "box": [
+    8,
+    4,
+    88,
+    19
+   ],
+   "text": "Replay Voice",
+   "size": 9,
+   "stroke_w": 1,
+   "pad": 2,
+   "fill": "#7285d8",
+   "stroke": "#4050a0",
+   "shadow_fill": "#303858",
+   "shadow_offset": [
+    1,
+    1
+   ],
+   "detect_blue": true,
+   "mask_dilate": 3
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "regions": [
+  {
+   "box": [
+    124,
+    4,
+    322,
+    35
+   ],
+   "text": "Where to?",
+   "size": 22,
+   "stroke_w": 3,
+   "detect_cyan": true,
+   "mask_dilate": 1,
+   "pad": 2,
+   "detect_darkblue": true
+  },
+  {
+   "box": [
+    158,
+    180,
+    240,
+    218
+   ],
+   "text": "Hall",
+   "size": 20,
+   "stroke_w": 3,
+   "detect_cyan": true,
+   "mask_dilate": 2
+  },
+  {
+   "box": [
+    611,
+    157,
+    674,
+    202
+   ],
+   "text": "Entr.",
+   "size": 16,
+   "stroke_w": 2,
+   "detect_cyan": true,
+   "mask_dilate": 2
+  },
+  {
+   "box": [
+    596,
+    247,
+    662,
+    290
+   ],
+   "text": "Register",
+   "size": 15,
+   "stroke_w": 2,
+   "detect_cyan": true,
+   "mask_dilate": 2
+  },
+  {
+   "box": [
+    293,
+    304,
+    407,
+    362
+   ],
+   "text": "Coffee\nCounter",
+   "size": 16,
+   "stroke_w": 2,
+   "spacing": 0,
+   "detect_cyan": true,
+   "mask_dilate": 2,
+   "dx": 0,
+   "dy": 0
+  },
+  {
+   "box": [
+    433,
+    350,
+    506,
+    383
+   ],
+   "text": "Kitchen",
+   "size": 18,
+   "stroke_w": 2,
+   "detect_cyan": true,
+   "mask_dilate": 2
+  },
+  {
+   "box": [
+    101,
+    444,
+    196,
+    490
+   ],
+   "text": "Office",
+   "size": 20,
+   "stroke_w": 3,
+   "detect_cyan": true,
+   "mask_dilate": 2
+  }
+ ]
+}

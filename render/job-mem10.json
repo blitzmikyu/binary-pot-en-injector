@@ -1,0 +1,22 @@
+{
+ "mode": "two_state_round_exit_button",
+ "source": "gfx-orig/arc1/mem10.jpg",
+ "output": "gfx-work/arc1/mem10.jpg",
+ "cells": [
+  {
+   "center": [
+    30,
+    25
+   ],
+   "text": "EXIT"
+  },
+  {
+   "center": [
+    90,
+    25
+   ],
+   "text": "EXIT"
+  }
+ ],
+ "notes": "Normal/hover button cells rebuilt as clean localized molded circles."
+}
